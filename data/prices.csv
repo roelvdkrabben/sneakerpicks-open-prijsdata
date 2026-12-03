@@ -35,8 +35,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-01,nike,air-max-plus,Nike,Air Max Plus,99.99,99.99,2,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-07-01,nike,cortez,Nike,Cortez,40,40,3,https://sneakerpicks.nl/merken/nike/cortez
 2026-07-01,nike,dunk-high,Nike,Dunk High,80,74,4,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-07-01,nike,dunk-low,Nike,Dunk Low,53.96,53.96,7,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-07-01,nike,p-6000,Nike,P-6000,84.99,84.99,4,https://sneakerpicks.nl/merken/nike/p-6000
+2026-07-01,nike,dunk-low,Nike,Dunk Low,89.96,89,7,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-07-01,nike,p-6000,Nike,P-6000,69,59.99,4,https://sneakerpicks.nl/merken/nike/p-6000
 2026-07-01,nike,pegasus,Nike,Pegasus,100,100,5,https://sneakerpicks.nl/merken/nike/pegasus
 2026-07-01,nike,vomero-5,Nike,Vomero 5,69.99,69,3,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-07-01,puma,palermo,PUMA,Palermo,36.99,36.99,4,https://sneakerpicks.nl/merken/puma/palermo
@@ -81,8 +81,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-02,nike,air-max-plus,Nike,Air Max Plus,69,99.99,2,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-07-02,nike,cortez,Nike,Cortez,40,40,3,https://sneakerpicks.nl/merken/nike/cortez
 2026-07-02,nike,dunk-high,Nike,Dunk High,99.49,74,4,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-07-02,nike,dunk-low,Nike,Dunk Low,53.96,53.96,7,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-07-02,nike,p-6000,Nike,P-6000,84.99,84.99,4,https://sneakerpicks.nl/merken/nike/p-6000
+2026-07-02,nike,dunk-low,Nike,Dunk Low,89,89,7,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-07-02,nike,p-6000,Nike,P-6000,69,59.99,4,https://sneakerpicks.nl/merken/nike/p-6000
 2026-07-02,nike,pegasus,Nike,Pegasus,100,100,5,https://sneakerpicks.nl/merken/nike/pegasus
 2026-07-02,nike,vomero-5,Nike,Vomero 5,68,69,3,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-07-02,puma,palermo,PUMA,Palermo,36.99,36.99,3,https://sneakerpicks.nl/merken/puma/palermo
@@ -127,8 +127,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-03,nike,air-max-plus,Nike,Air Max Plus,99.99,99.99,2,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-07-03,nike,cortez,Nike,Cortez,40,40,3,https://sneakerpicks.nl/merken/nike/cortez
 2026-07-03,nike,dunk-high,Nike,Dunk High,74,74,4,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-07-03,nike,dunk-low,Nike,Dunk Low,53.96,53.96,7,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-07-03,nike,p-6000,Nike,P-6000,84.99,84.99,4,https://sneakerpicks.nl/merken/nike/p-6000
+2026-07-03,nike,dunk-low,Nike,Dunk Low,89,89,7,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-07-03,nike,p-6000,Nike,P-6000,69.99,59.99,4,https://sneakerpicks.nl/merken/nike/p-6000
 2026-07-03,nike,pegasus,Nike,Pegasus,100,100,5,https://sneakerpicks.nl/merken/nike/pegasus
 2026-07-03,nike,vomero-5,Nike,Vomero 5,68,69,3,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-07-03,puma,palermo,PUMA,Palermo,36.99,36.99,4,https://sneakerpicks.nl/merken/puma/palermo
@@ -173,8 +173,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-04,nike,air-max-plus,Nike,Air Max Plus,99.99,99.99,2,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-07-04,nike,cortez,Nike,Cortez,40,40,3,https://sneakerpicks.nl/merken/nike/cortez
 2026-07-04,nike,dunk-high,Nike,Dunk High,74,74,4,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-07-04,nike,dunk-low,Nike,Dunk Low,53.96,53.96,7,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-07-04,nike,p-6000,Nike,P-6000,84.99,84.99,4,https://sneakerpicks.nl/merken/nike/p-6000
+2026-07-04,nike,dunk-low,Nike,Dunk Low,89.95,89,7,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-07-04,nike,p-6000,Nike,P-6000,69.99,59.99,4,https://sneakerpicks.nl/merken/nike/p-6000
 2026-07-04,nike,pegasus,Nike,Pegasus,100,100,5,https://sneakerpicks.nl/merken/nike/pegasus
 2026-07-04,nike,vomero-5,Nike,Vomero 5,90,69,3,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-07-04,puma,palermo,PUMA,Palermo,36.99,36.99,3,https://sneakerpicks.nl/merken/puma/palermo
@@ -219,8 +219,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-05,nike,air-max-plus,Nike,Air Max Plus,99.99,99.99,2,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-07-05,nike,cortez,Nike,Cortez,40,40,3,https://sneakerpicks.nl/merken/nike/cortez
 2026-07-05,nike,dunk-high,Nike,Dunk High,74,74,4,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-07-05,nike,dunk-low,Nike,Dunk Low,53.96,53.96,7,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-07-05,nike,p-6000,Nike,P-6000,84.99,84.99,4,https://sneakerpicks.nl/merken/nike/p-6000
+2026-07-05,nike,dunk-low,Nike,Dunk Low,89,89,7,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-07-05,nike,p-6000,Nike,P-6000,69.99,59.99,4,https://sneakerpicks.nl/merken/nike/p-6000
 2026-07-05,nike,pegasus,Nike,Pegasus,100,100,5,https://sneakerpicks.nl/merken/nike/pegasus
 2026-07-05,nike,vomero-5,Nike,Vomero 5,69,69,3,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-07-05,puma,palermo,PUMA,Palermo,36.99,36.99,4,https://sneakerpicks.nl/merken/puma/palermo
@@ -265,8 +265,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-06,nike,air-max-plus,Nike,Air Max Plus,99.99,99.99,2,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-07-06,nike,cortez,Nike,Cortez,40,40,3,https://sneakerpicks.nl/merken/nike/cortez
 2026-07-06,nike,dunk-high,Nike,Dunk High,99.49,74,4,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-07-06,nike,dunk-low,Nike,Dunk Low,53.96,53.96,7,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-07-06,nike,p-6000,Nike,P-6000,84.99,84.99,4,https://sneakerpicks.nl/merken/nike/p-6000
+2026-07-06,nike,dunk-low,Nike,Dunk Low,89,89,7,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-07-06,nike,p-6000,Nike,P-6000,69.99,59.99,4,https://sneakerpicks.nl/merken/nike/p-6000
 2026-07-06,nike,pegasus,Nike,Pegasus,100,100,5,https://sneakerpicks.nl/merken/nike/pegasus
 2026-07-06,nike,vomero-5,Nike,Vomero 5,69,69,3,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-07-06,puma,palermo,PUMA,Palermo,36.99,36.99,4,https://sneakerpicks.nl/merken/puma/palermo
@@ -281,7 +281,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-07,adidas,gazelle-bold,adidas,Gazelle Bold,50,56,6,https://sneakerpicks.nl/merken/adidas/gazelle-bold
 2026-07-07,adidas,handball-spezial,adidas,Handball Spezial,54.98,54.98,9,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-07-07,adidas,samba,adidas,Samba,50,51.98,9,https://sneakerpicks.nl/merken/adidas/samba
-2026-07-07,adidas,samba-og,adidas,Samba OG,70,70,9,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-07-07,adidas,samba-og,adidas,Samba OG,63,70,9,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-07-07,adidas,sl-72,adidas,SL 72,45,50,5,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-07-07,adidas,stan-smith,adidas,Stan Smith,84,103.33,4,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-07-07,adidas,superstar,adidas,Superstar,48.99,50,7,https://sneakerpicks.nl/merken/adidas/superstar
@@ -311,8 +311,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-07,nike,air-max-plus,Nike,Air Max Plus,99.99,99.99,2,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-07-07,nike,cortez,Nike,Cortez,40,40,3,https://sneakerpicks.nl/merken/nike/cortez
 2026-07-07,nike,dunk-high,Nike,Dunk High,74,74,4,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-07-07,nike,dunk-low,Nike,Dunk Low,53.96,53.96,7,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-07-07,nike,p-6000,Nike,P-6000,84.99,84.99,4,https://sneakerpicks.nl/merken/nike/p-6000
+2026-07-07,nike,dunk-low,Nike,Dunk Low,89,89,7,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-07-07,nike,p-6000,Nike,P-6000,69.99,59.99,4,https://sneakerpicks.nl/merken/nike/p-6000
 2026-07-07,nike,pegasus,Nike,Pegasus,100,100,5,https://sneakerpicks.nl/merken/nike/pegasus
 2026-07-07,nike,vomero-5,Nike,Vomero 5,69,69,3,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-07-07,puma,palermo,PUMA,Palermo,36.99,36.99,3,https://sneakerpicks.nl/merken/puma/palermo
@@ -327,7 +327,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-08,adidas,gazelle-bold,adidas,Gazelle Bold,50,56,6,https://sneakerpicks.nl/merken/adidas/gazelle-bold
 2026-07-08,adidas,handball-spezial,adidas,Handball Spezial,48.99,54.98,9,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-07-08,adidas,samba,adidas,Samba,50,51.98,9,https://sneakerpicks.nl/merken/adidas/samba
-2026-07-08,adidas,samba-og,adidas,Samba OG,70,70,9,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-07-08,adidas,samba-og,adidas,Samba OG,63,70,9,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-07-08,adidas,sl-72,adidas,SL 72,40,50,5,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-07-08,adidas,stan-smith,adidas,Stan Smith,84,103.33,4,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-07-08,adidas,superstar,adidas,Superstar,48.99,50,7,https://sneakerpicks.nl/merken/adidas/superstar
@@ -357,8 +357,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-08,nike,air-max-plus,Nike,Air Max Plus,99.99,99.99,2,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-07-08,nike,cortez,Nike,Cortez,40,40,3,https://sneakerpicks.nl/merken/nike/cortez
 2026-07-08,nike,dunk-high,Nike,Dunk High,74,74,4,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-07-08,nike,dunk-low,Nike,Dunk Low,53.96,53.96,7,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-07-08,nike,p-6000,Nike,P-6000,84.99,84.99,4,https://sneakerpicks.nl/merken/nike/p-6000
+2026-07-08,nike,dunk-low,Nike,Dunk Low,89,89,7,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-07-08,nike,p-6000,Nike,P-6000,69.99,60,4,https://sneakerpicks.nl/merken/nike/p-6000
 2026-07-08,nike,pegasus,Nike,Pegasus,100,100,5,https://sneakerpicks.nl/merken/nike/pegasus
 2026-07-08,nike,vomero-5,Nike,Vomero 5,69,69,3,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-07-08,puma,palermo,PUMA,Palermo,36.99,36.99,4,https://sneakerpicks.nl/merken/puma/palermo
@@ -373,7 +373,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-16,adidas,gazelle-bold,adidas,Gazelle Bold,43,,12,https://sneakerpicks.nl/merken/adidas/gazelle-bold
 2026-10-16,adidas,handball-spezial,adidas,Handball Spezial,48.75,,16,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-10-16,adidas,samba,adidas,Samba,59,,14,https://sneakerpicks.nl/merken/adidas/samba
-2026-10-16,adidas,samba-og,adidas,Samba OG,68,,16,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-10-16,adidas,samba-og,adidas,Samba OG,64.98,,16,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-10-16,adidas,sl-72,adidas,SL 72,44.95,,12,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-10-16,adidas,stan-smith,adidas,Stan Smith,93.95,,10,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-10-16,adidas,superstar,adidas,Superstar,48.99,,11,https://sneakerpicks.nl/merken/adidas/superstar
@@ -403,8 +403,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-16,nike,air-max-plus,Nike,Air Max Plus,65,,9,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-16,nike,cortez,Nike,Cortez,55,,7,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-16,nike,dunk-high,Nike,Dunk High,49.95,,8,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-16,nike,dunk-low,Nike,Dunk Low,49.95,,12,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-10-16,nike,p-6000,Nike,P-6000,83.95,,14,https://sneakerpicks.nl/merken/nike/p-6000
+2026-10-16,nike,dunk-low,Nike,Dunk Low,89,,11,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-16,nike,p-6000,Nike,P-6000,65,,14,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-16,nike,pegasus,Nike,Pegasus,96,,11,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-16,nike,vomero-5,Nike,Vomero 5,59.99,,6,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-10-16,puma,palermo,PUMA,Palermo,32.95,,5,https://sneakerpicks.nl/merken/puma/palermo
@@ -419,7 +419,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-17,adidas,gazelle-bold,adidas,Gazelle Bold,43,,12,https://sneakerpicks.nl/merken/adidas/gazelle-bold
 2026-10-17,adidas,handball-spezial,adidas,Handball Spezial,40.6,,16,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-10-17,adidas,samba,adidas,Samba,50,,14,https://sneakerpicks.nl/merken/adidas/samba
-2026-10-17,adidas,samba-og,adidas,Samba OG,68,,16,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-10-17,adidas,samba-og,adidas,Samba OG,64.98,,16,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-10-17,adidas,sl-72,adidas,SL 72,44.95,,12,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-10-17,adidas,stan-smith,adidas,Stan Smith,93.95,,10,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-10-17,adidas,superstar,adidas,Superstar,50,,11,https://sneakerpicks.nl/merken/adidas/superstar
@@ -449,8 +449,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-17,nike,air-max-plus,Nike,Air Max Plus,65,,9,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-17,nike,cortez,Nike,Cortez,58,,7,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-17,nike,dunk-high,Nike,Dunk High,49.95,,8,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-17,nike,dunk-low,Nike,Dunk Low,49.95,,12,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-10-17,nike,p-6000,Nike,P-6000,83.95,,14,https://sneakerpicks.nl/merken/nike/p-6000
+2026-10-17,nike,dunk-low,Nike,Dunk Low,89,,12,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-17,nike,p-6000,Nike,P-6000,59.99,,14,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-17,nike,pegasus,Nike,Pegasus,97,,10,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-17,nike,vomero-5,Nike,Vomero 5,69.99,,6,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-10-17,puma,palermo,PUMA,Palermo,32.95,,5,https://sneakerpicks.nl/merken/puma/palermo
@@ -465,7 +465,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-18,adidas,gazelle-bold,adidas,Gazelle Bold,43,,12,https://sneakerpicks.nl/merken/adidas/gazelle-bold
 2026-10-18,adidas,handball-spezial,adidas,Handball Spezial,40.6,,16,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-10-18,adidas,samba,adidas,Samba,50,,15,https://sneakerpicks.nl/merken/adidas/samba
-2026-10-18,adidas,samba-og,adidas,Samba OG,68,,16,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-10-18,adidas,samba-og,adidas,Samba OG,64.98,,16,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-10-18,adidas,sl-72,adidas,SL 72,44.95,,11,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-10-18,adidas,stan-smith,adidas,Stan Smith,84.99,,10,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-10-18,adidas,superstar,adidas,Superstar,50,,12,https://sneakerpicks.nl/merken/adidas/superstar
@@ -496,8 +496,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-18,nike,air-max-plus,Nike,Air Max Plus,65,,9,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-18,nike,cortez,Nike,Cortez,55,,7,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-18,nike,dunk-high,Nike,Dunk High,49.95,,8,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-18,nike,dunk-low,Nike,Dunk Low,49.95,,12,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-10-18,nike,p-6000,Nike,P-6000,83.95,,15,https://sneakerpicks.nl/merken/nike/p-6000
+2026-10-18,nike,dunk-low,Nike,Dunk Low,89,,12,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-18,nike,p-6000,Nike,P-6000,47,,15,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-18,nike,pegasus,Nike,Pegasus,97,,12,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-18,nike,vomero-5,Nike,Vomero 5,59.99,,6,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-10-18,puma,palermo,PUMA,Palermo,32.95,,7,https://sneakerpicks.nl/merken/puma/palermo
@@ -511,7 +511,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-19,adidas,gazelle,adidas,Gazelle,43,,16,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-10-19,adidas,handball-spezial,adidas,Handball Spezial,49.95,,16,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-10-19,adidas,samba,adidas,Samba,59,,15,https://sneakerpicks.nl/merken/adidas/samba
-2026-10-19,adidas,samba-og,adidas,Samba OG,68,,16,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-10-19,adidas,samba-og,adidas,Samba OG,64.98,,16,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-10-19,adidas,sl-72,adidas,SL 72,44.95,,11,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-10-19,adidas,stan-smith,adidas,Stan Smith,84.99,,10,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-10-19,adidas,superstar,adidas,Superstar,50,,12,https://sneakerpicks.nl/merken/adidas/superstar
@@ -540,8 +540,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-19,nike,air-max-plus,Nike,Air Max Plus,59.99,,9,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-19,nike,cortez,Nike,Cortez,58,,7,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-19,nike,dunk-high,Nike,Dunk High,49.95,,8,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-19,nike,dunk-low,Nike,Dunk Low,49.95,,12,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-10-19,nike,p-6000,Nike,P-6000,83.95,,15,https://sneakerpicks.nl/merken/nike/p-6000
+2026-10-19,nike,dunk-low,Nike,Dunk Low,89.95,,12,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-19,nike,p-6000,Nike,P-6000,65,,15,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-19,nike,pegasus,Nike,Pegasus,97,,11,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-19,nike,vomero-5,Nike,Vomero 5,79.95,,7,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-10-19,puma,palermo,PUMA,Palermo,32.95,,7,https://sneakerpicks.nl/merken/puma/palermo
@@ -555,7 +555,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-20,adidas,gazelle,adidas,Gazelle,43,,16,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-10-20,adidas,handball-spezial,adidas,Handball Spezial,49.95,,16,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-10-20,adidas,samba,adidas,Samba,59,,15,https://sneakerpicks.nl/merken/adidas/samba
-2026-10-20,adidas,samba-og,adidas,Samba OG,68,,16,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-10-20,adidas,samba-og,adidas,Samba OG,64.98,,16,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-10-20,adidas,sl-72,adidas,SL 72,44.95,,11,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-10-20,adidas,stan-smith,adidas,Stan Smith,84.99,,10,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-10-20,adidas,superstar,adidas,Superstar,50,,12,https://sneakerpicks.nl/merken/adidas/superstar
@@ -584,8 +584,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-20,nike,air-max-plus,Nike,Air Max Plus,65,,9,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-20,nike,cortez,Nike,Cortez,58,,8,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-20,nike,dunk-high,Nike,Dunk High,49.95,,8,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-20,nike,dunk-low,Nike,Dunk Low,49.95,,12,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-10-20,nike,p-6000,Nike,P-6000,83.95,,15,https://sneakerpicks.nl/merken/nike/p-6000
+2026-10-20,nike,dunk-low,Nike,Dunk Low,89.95,,12,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-20,nike,p-6000,Nike,P-6000,65,,15,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-20,nike,pegasus,Nike,Pegasus,96,,11,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-20,nike,vomero-5,Nike,Vomero 5,79.95,,7,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-10-20,puma,palermo,PUMA,Palermo,32.95,,7,https://sneakerpicks.nl/merken/puma/palermo
@@ -599,7 +599,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-21,adidas,gazelle,adidas,Gazelle,43,,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-10-21,adidas,handball-spezial,adidas,Handball Spezial,49.95,,19,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-10-21,adidas,samba,adidas,Samba,59,,18,https://sneakerpicks.nl/merken/adidas/samba
-2026-10-21,adidas,samba-og,adidas,Samba OG,65.99,,19,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-10-21,adidas,samba-og,adidas,Samba OG,64.98,,19,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-10-21,adidas,sl-72,adidas,SL 72,44.95,,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-10-21,adidas,stan-smith,adidas,Stan Smith,84.99,,12,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-10-21,adidas,superstar,adidas,Superstar,50,,15,https://sneakerpicks.nl/merken/adidas/superstar
@@ -628,8 +628,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-21,nike,air-max-plus,Nike,Air Max Plus,65,,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-21,nike,cortez,Nike,Cortez,35.99,,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-21,nike,dunk-high,Nike,Dunk High,49.95,,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-21,nike,dunk-low,Nike,Dunk Low,49.95,,16,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-10-21,nike,p-6000,Nike,P-6000,83.95,,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-10-21,nike,dunk-low,Nike,Dunk Low,89.5,,15,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-21,nike,p-6000,Nike,P-6000,43.99,,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-21,nike,pegasus,Nike,Pegasus,98,,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-21,nike,vomero-5,Nike,Vomero 5,63.99,,12,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-10-21,puma,palermo,PUMA,Palermo,34.99,,9,https://sneakerpicks.nl/merken/puma/palermo
@@ -643,7 +643,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-22,adidas,gazelle,adidas,Gazelle,47,43,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-10-22,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,19,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-10-22,adidas,samba,adidas,Samba,55,59,18,https://sneakerpicks.nl/merken/adidas/samba
-2026-10-22,adidas,samba-og,adidas,Samba OG,65.99,68,19,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-10-22,adidas,samba-og,adidas,Samba OG,64.98,64.98,19,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-10-22,adidas,sl-72,adidas,SL 72,44.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-10-22,adidas,stan-smith,adidas,Stan Smith,84.99,84.99,12,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-10-22,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
@@ -672,8 +672,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-22,nike,air-max-plus,Nike,Air Max Plus,65,65,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-22,nike,cortez,Nike,Cortez,35.99,55,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-22,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-22,nike,dunk-low,Nike,Dunk Low,49.95,49.95,16,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-10-22,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-10-22,nike,dunk-low,Nike,Dunk Low,89.5,89.5,15,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-22,nike,p-6000,Nike,P-6000,43.99,59.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-22,nike,pegasus,Nike,Pegasus,97,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-22,nike,vomero-5,Nike,Vomero 5,63.99,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-10-22,puma,palermo,PUMA,Palermo,34.99,32.95,10,https://sneakerpicks.nl/merken/puma/palermo
@@ -687,7 +687,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-23,adidas,gazelle,adidas,Gazelle,47.98,43,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-10-23,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,19,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-10-23,adidas,samba,adidas,Samba,55,57,18,https://sneakerpicks.nl/merken/adidas/samba
-2026-10-23,adidas,samba-og,adidas,Samba OG,65.99,68,19,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-10-23,adidas,samba-og,adidas,Samba OG,64.98,64.98,19,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-10-23,adidas,sl-72,adidas,SL 72,44.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-10-23,adidas,stan-smith,adidas,Stan Smith,84.99,84.99,12,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-10-23,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
@@ -716,8 +716,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-23,nike,air-max-plus,Nike,Air Max Plus,65,65,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-23,nike,cortez,Nike,Cortez,35.99,55,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-23,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-23,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-10-23,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-10-23,nike,dunk-low,Nike,Dunk Low,89.5,89.5,15,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-23,nike,p-6000,Nike,P-6000,43.99,53.5,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-23,nike,pegasus,Nike,Pegasus,96,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-23,nike,vomero-5,Nike,Vomero 5,63.99,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-10-23,puma,palermo,PUMA,Palermo,34.99,32.95,10,https://sneakerpicks.nl/merken/puma/palermo
@@ -731,7 +731,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-24,adidas,gazelle,adidas,Gazelle,47.99,43,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-10-24,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,19,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-10-24,adidas,samba,adidas,Samba,55,55,18,https://sneakerpicks.nl/merken/adidas/samba
-2026-10-24,adidas,samba-og,adidas,Samba OG,65.99,68,19,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-10-24,adidas,samba-og,adidas,Samba OG,64,64.98,19,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-10-24,adidas,sl-72,adidas,SL 72,44.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-10-24,adidas,stan-smith,adidas,Stan Smith,84.99,84.99,12,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-10-24,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
@@ -760,8 +760,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-24,nike,air-max-plus,Nike,Air Max Plus,90,65,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-24,nike,cortez,Nike,Cortez,35.99,55,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-24,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-24,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-10-24,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-10-24,nike,dunk-low,Nike,Dunk Low,89.5,89.5,15,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-24,nike,p-6000,Nike,P-6000,43.99,47,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-24,nike,pegasus,Nike,Pegasus,96,97,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-24,nike,vomero-5,Nike,Vomero 5,63.99,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-10-24,puma,palermo,PUMA,Palermo,34.99,32.95,10,https://sneakerpicks.nl/merken/puma/palermo
@@ -775,7 +775,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-25,adidas,gazelle,adidas,Gazelle,47.99,43,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-10-25,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,19,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-10-25,adidas,samba,adidas,Samba,55,55,18,https://sneakerpicks.nl/merken/adidas/samba
-2026-10-25,adidas,samba-og,adidas,Samba OG,65.99,67,19,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-10-25,adidas,samba-og,adidas,Samba OG,64,64.98,19,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-10-25,adidas,sl-72,adidas,SL 72,44.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-10-25,adidas,stan-smith,adidas,Stan Smith,84.99,84.99,12,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-10-25,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
@@ -804,8 +804,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-25,nike,air-max-plus,Nike,Air Max Plus,90,65,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-25,nike,cortez,Nike,Cortez,35.99,45.5,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-25,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-25,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-10-25,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-10-25,nike,dunk-low,Nike,Dunk Low,89.5,89.5,15,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-25,nike,p-6000,Nike,P-6000,43.99,45.5,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-25,nike,pegasus,Nike,Pegasus,98.95,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-25,nike,vomero-5,Nike,Vomero 5,63.99,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-10-25,puma,palermo,PUMA,Palermo,32.95,32.95,9,https://sneakerpicks.nl/merken/puma/palermo
@@ -819,7 +819,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-26,adidas,gazelle,adidas,Gazelle,47.99,43,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-10-26,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,19,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-10-26,adidas,samba,adidas,Samba,55,55,18,https://sneakerpicks.nl/merken/adidas/samba
-2026-10-26,adidas,samba-og,adidas,Samba OG,65.99,65.99,19,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-10-26,adidas,samba-og,adidas,Samba OG,64,64.98,19,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-10-26,adidas,sl-72,adidas,SL 72,44.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-10-26,adidas,stan-smith,adidas,Stan Smith,84.99,84.99,12,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-10-26,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
@@ -848,8 +848,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-26,nike,air-max-plus,Nike,Air Max Plus,90,65,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-26,nike,cortez,Nike,Cortez,35.99,35.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-26,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-26,nike,dunk-low,Nike,Dunk Low,49.95,49.95,16,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-10-26,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-10-26,nike,dunk-low,Nike,Dunk Low,89.5,89.5,15,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-26,nike,p-6000,Nike,P-6000,43.99,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-26,nike,pegasus,Nike,Pegasus,96,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-26,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-10-26,puma,palermo,PUMA,Palermo,32.95,32.95,10,https://sneakerpicks.nl/merken/puma/palermo
@@ -863,7 +863,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-27,adidas,gazelle,adidas,Gazelle,47,45,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-10-27,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,19,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-10-27,adidas,samba,adidas,Samba,55,55,18,https://sneakerpicks.nl/merken/adidas/samba
-2026-10-27,adidas,samba-og,adidas,Samba OG,65.99,65.99,19,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-10-27,adidas,samba-og,adidas,Samba OG,65,64.98,19,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-10-27,adidas,sl-72,adidas,SL 72,44.95,44.95,13,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-10-27,adidas,stan-smith,adidas,Stan Smith,84.99,84.99,12,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-10-27,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
@@ -892,8 +892,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-27,nike,air-max-plus,Nike,Air Max Plus,89.99,65,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-27,nike,cortez,Nike,Cortez,35.99,35.99,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-27,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-27,nike,dunk-low,Nike,Dunk Low,49.95,49.95,16,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-10-27,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-10-27,nike,dunk-low,Nike,Dunk Low,89.5,89.5,15,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-27,nike,p-6000,Nike,P-6000,43.99,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-27,nike,pegasus,Nike,Pegasus,96,96.5,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-27,nike,vomero-5,Nike,Vomero 5,63.99,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-10-27,puma,palermo,PUMA,Palermo,32.95,32.95,10,https://sneakerpicks.nl/merken/puma/palermo
@@ -907,7 +907,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-28,adidas,gazelle,adidas,Gazelle,47,47,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-10-28,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,19,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-10-28,adidas,samba,adidas,Samba,55,55,18,https://sneakerpicks.nl/merken/adidas/samba
-2026-10-28,adidas,samba-og,adidas,Samba OG,65.99,65.99,19,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-10-28,adidas,samba-og,adidas,Samba OG,65,64.98,19,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-10-28,adidas,sl-72,adidas,SL 72,44.95,44.95,13,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-10-28,adidas,stan-smith,adidas,Stan Smith,84.99,84.99,12,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-10-28,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
@@ -936,8 +936,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-28,nike,air-max-plus,Nike,Air Max Plus,90,65,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-28,nike,cortez,Nike,Cortez,35.99,35.99,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-28,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-28,nike,dunk-low,Nike,Dunk Low,49.95,49.95,16,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-10-28,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-10-28,nike,dunk-low,Nike,Dunk Low,89.5,89.5,15,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-28,nike,p-6000,Nike,P-6000,43.99,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-28,nike,pegasus,Nike,Pegasus,96,96,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-28,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-10-28,puma,palermo,PUMA,Palermo,32.95,32.95,10,https://sneakerpicks.nl/merken/puma/palermo
@@ -951,7 +951,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-29,adidas,gazelle,adidas,Gazelle,47.99,47,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-10-29,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,19,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-10-29,adidas,samba,adidas,Samba,55,55,18,https://sneakerpicks.nl/merken/adidas/samba
-2026-10-29,adidas,samba-og,adidas,Samba OG,65.99,65.99,19,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-10-29,adidas,samba-og,adidas,Samba OG,65,64.98,19,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-10-29,adidas,sl-72,adidas,SL 72,44.95,44.95,13,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-10-29,adidas,stan-smith,adidas,Stan Smith,84.99,84.99,12,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-10-29,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
@@ -979,8 +979,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-29,nike,air-max-97,Nike,Air Max 97,118,79.95,5,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-10-29,nike,air-max-plus,Nike,Air Max Plus,90,65,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-29,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-29,nike,dunk-low,Nike,Dunk Low,49.95,49.95,15,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-10-29,nike,p-6000,Nike,P-6000,83.95,83.95,18,https://sneakerpicks.nl/merken/nike/p-6000
+2026-10-29,nike,dunk-low,Nike,Dunk Low,89.5,89.5,14,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-29,nike,p-6000,Nike,P-6000,43.99,43.99,18,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-29,nike,pegasus,Nike,Pegasus,97,96.5,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-29,nike,vomero-5,Nike,Vomero 5,63.99,63.99,9,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-10-29,puma,palermo,PUMA,Palermo,32.95,32.95,10,https://sneakerpicks.nl/merken/puma/palermo
@@ -994,7 +994,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-30,adidas,gazelle,adidas,Gazelle,47,47,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-10-30,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,19,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-10-30,adidas,samba,adidas,Samba,55,55,18,https://sneakerpicks.nl/merken/adidas/samba
-2026-10-30,adidas,samba-og,adidas,Samba OG,65.99,65.99,19,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-10-30,adidas,samba-og,adidas,Samba OG,65,64.98,19,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-10-30,adidas,sl-72,adidas,SL 72,44.95,44.95,13,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-10-30,adidas,stan-smith,adidas,Stan Smith,84.99,84.99,12,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-10-30,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
@@ -1022,8 +1022,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-30,nike,air-max-97,Nike,Air Max 97,104.99,79.95,5,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-10-30,nike,air-max-plus,Nike,Air Max Plus,65,65,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-30,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-30,nike,dunk-low,Nike,Dunk Low,49.95,49.95,15,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-10-30,nike,p-6000,Nike,P-6000,83.95,83.95,18,https://sneakerpicks.nl/merken/nike/p-6000
+2026-10-30,nike,dunk-low,Nike,Dunk Low,89.5,89.5,14,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-30,nike,p-6000,Nike,P-6000,43.99,43.99,18,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-30,nike,pegasus,Nike,Pegasus,98.95,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-30,nike,vomero-5,Nike,Vomero 5,63.99,63.99,9,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-10-30,puma,palermo,PUMA,Palermo,32.95,32.95,9,https://sneakerpicks.nl/merken/puma/palermo
@@ -1037,7 +1037,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-31,adidas,gazelle,adidas,Gazelle,47,47,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-10-31,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,19,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-10-31,adidas,samba,adidas,Samba,55,55,18,https://sneakerpicks.nl/merken/adidas/samba
-2026-10-31,adidas,samba-og,adidas,Samba OG,65.99,65.99,19,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-10-31,adidas,samba-og,adidas,Samba OG,65,64.98,19,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-10-31,adidas,sl-72,adidas,SL 72,44.95,44.95,13,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-10-31,adidas,stan-smith,adidas,Stan Smith,84.99,84.99,12,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-10-31,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
@@ -1065,8 +1065,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-31,nike,air-max-97,Nike,Air Max 97,118,81.47,5,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-10-31,nike,air-max-plus,Nike,Air Max Plus,90,65,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-31,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-31,nike,dunk-low,Nike,Dunk Low,49.95,49.95,15,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-10-31,nike,p-6000,Nike,P-6000,83.95,83.95,17,https://sneakerpicks.nl/merken/nike/p-6000
+2026-10-31,nike,dunk-low,Nike,Dunk Low,89.5,89.5,14,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-31,nike,p-6000,Nike,P-6000,43.99,43.99,18,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-31,nike,pegasus,Nike,Pegasus,96,96.5,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-31,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-10-31,puma,palermo,PUMA,Palermo,32.95,32.95,10,https://sneakerpicks.nl/merken/puma/palermo
@@ -1080,7 +1080,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-01,adidas,gazelle,adidas,Gazelle,47,47,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-01,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,19,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-01,adidas,samba,adidas,Samba,55,55,18,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-01,adidas,samba-og,adidas,Samba OG,65.99,65.99,19,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-01,adidas,samba-og,adidas,Samba OG,65,64.98,19,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-01,adidas,sl-72,adidas,SL 72,44.95,44.95,13,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-01,adidas,stan-smith,adidas,Stan Smith,84.99,84.99,12,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-11-01,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
@@ -1108,8 +1108,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-01,nike,air-max-97,Nike,Air Max 97,118,83,5,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-01,nike,air-max-plus,Nike,Air Max Plus,90,65,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-01,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-01,nike,dunk-low,Nike,Dunk Low,49.95,49.95,15,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-01,nike,p-6000,Nike,P-6000,83.95,83.95,17,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-01,nike,dunk-low,Nike,Dunk Low,89.5,89.5,14,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-01,nike,p-6000,Nike,P-6000,43.99,43.99,17,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-01,nike,pegasus,Nike,Pegasus,96,96,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-01,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-01,puma,palermo,PUMA,Palermo,32.95,32.95,10,https://sneakerpicks.nl/merken/puma/palermo
@@ -1123,7 +1123,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-02,adidas,gazelle,adidas,Gazelle,47,47,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-02,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,19,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-02,adidas,samba,adidas,Samba,55,55,18,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-02,adidas,samba-og,adidas,Samba OG,65.99,65.99,19,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-02,adidas,samba-og,adidas,Samba OG,65,64.98,19,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-02,adidas,sl-72,adidas,SL 72,44.95,44.95,13,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-02,adidas,stan-smith,adidas,Stan Smith,84.99,84.99,12,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-11-02,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
@@ -1151,8 +1151,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-02,nike,air-max-97,Nike,Air Max 97,118,94,4,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-02,nike,air-max-plus,Nike,Air Max Plus,89.99,77.5,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-02,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-02,nike,dunk-low,Nike,Dunk Low,49.95,49.95,15,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-02,nike,p-6000,Nike,P-6000,83.95,83.95,17,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-02,nike,dunk-low,Nike,Dunk Low,89.5,89.5,14,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-02,nike,p-6000,Nike,P-6000,43.99,43.99,17,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-02,nike,pegasus,Nike,Pegasus,96,96,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-02,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-02,puma,palermo,PUMA,Palermo,32.95,32.95,10,https://sneakerpicks.nl/merken/puma/palermo
@@ -1166,7 +1166,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-03,adidas,gazelle,adidas,Gazelle,47,47,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-03,adidas,handball-spezial,adidas,Handball Spezial,40,49.95,21,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-03,adidas,samba,adidas,Samba,55,55,18,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-03,adidas,samba-og,adidas,Samba OG,65.99,65.99,19,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-03,adidas,samba-og,adidas,Samba OG,65,64.98,19,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-03,adidas,sl-72,adidas,SL 72,44.95,44.95,13,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-03,adidas,stan-smith,adidas,Stan Smith,84.99,84.99,12,https://sneakerpicks.nl/merken/adidas/stan-smith
 2026-11-03,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
@@ -1194,8 +1194,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-03,nike,air-max-97,Nike,Air Max 97,118,104.99,4,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-03,nike,air-max-plus,Nike,Air Max Plus,84.99,84.99,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-03,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-03,nike,dunk-low,Nike,Dunk Low,49.95,49.95,16,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-03,nike,p-6000,Nike,P-6000,83.95,83.95,18,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-03,nike,dunk-low,Nike,Dunk Low,89,89.5,15,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-03,nike,p-6000,Nike,P-6000,43.99,43.99,18,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-03,nike,pegasus,Nike,Pegasus,96,96,13,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-03,nike,vomero-5,Nike,Vomero 5,63.99,63.99,9,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-03,puma,palermo,PUMA,Palermo,32.95,32.95,11,https://sneakerpicks.nl/merken/puma/palermo
@@ -1209,7 +1209,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-04,adidas,gazelle,adidas,Gazelle,47,47,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-04,adidas,handball-spezial,adidas,Handball Spezial,40,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-04,adidas,samba,adidas,Samba,55,55,19,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-04,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-04,adidas,samba-og,adidas,Samba OG,65,64.98,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-04,adidas,sl-72,adidas,SL 72,44.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-04,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-04,adidas,ultraboost,adidas,Ultraboost,82,83,7,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1235,8 +1235,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-04,nike,air-max-97,Nike,Air Max 97,79,94,6,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-04,nike,air-max-plus,Nike,Air Max Plus,90.95,87.49,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-04,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-04,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-04,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-04,nike,dunk-low,Nike,Dunk Low,89.5,89.5,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-04,nike,p-6000,Nike,P-6000,43.99,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-04,nike,pegasus,Nike,Pegasus,97,96,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-04,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-04,puma,palermo,PUMA,Palermo,32.95,32.95,11,https://sneakerpicks.nl/merken/puma/palermo
@@ -1250,7 +1250,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-05,adidas,gazelle,adidas,Gazelle,43.95,47,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-05,adidas,handball-spezial,adidas,Handball Spezial,40,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-05,adidas,samba,adidas,Samba,55,55,19,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-05,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-05,adidas,samba-og,adidas,Samba OG,65,64.98,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-05,adidas,sl-72,adidas,SL 72,39.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-05,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-05,adidas,ultraboost,adidas,Ultraboost,82,83,7,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1276,8 +1276,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-05,nike,air-max-97,Nike,Air Max 97,79.95,83,6,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-05,nike,air-max-plus,Nike,Air Max Plus,98,89.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-05,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-05,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-05,nike,p-6000,Nike,P-6000,83.95,83.95,20,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-05,nike,dunk-low,Nike,Dunk Low,89.5,89.5,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-05,nike,p-6000,Nike,P-6000,43.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-05,nike,pegasus,Nike,Pegasus,98.95,96,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-05,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-05,puma,palermo,PUMA,Palermo,32.95,32.95,11,https://sneakerpicks.nl/merken/puma/palermo
@@ -1291,7 +1291,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-06,adidas,gazelle,adidas,Gazelle,43.95,47,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-06,adidas,handball-spezial,adidas,Handball Spezial,40,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-06,adidas,samba,adidas,Samba,55,55,19,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-06,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-06,adidas,samba-og,adidas,Samba OG,65,64.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-06,adidas,sl-72,adidas,SL 72,39.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-06,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-06,adidas,ultraboost,adidas,Ultraboost,82,83,7,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1317,8 +1317,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-06,nike,air-max-97,Nike,Air Max 97,79.95,81.47,6,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-06,nike,air-max-plus,Nike,Air Max Plus,90,89.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-06,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-06,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-06,nike,p-6000,Nike,P-6000,83.95,83.95,20,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-06,nike,dunk-low,Nike,Dunk Low,89.5,89.5,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-06,nike,p-6000,Nike,P-6000,40,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-06,nike,pegasus,Nike,Pegasus,99.95,96.5,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-06,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-06,puma,palermo,PUMA,Palermo,32.95,32.95,12,https://sneakerpicks.nl/merken/puma/palermo
@@ -1332,7 +1332,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-07,adidas,gazelle,adidas,Gazelle,43.95,47,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-07,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-07,adidas,samba,adidas,Samba,55,55,19,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-07,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-07,adidas,samba-og,adidas,Samba OG,65,65,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-07,adidas,sl-72,adidas,SL 72,39.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-07,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-07,adidas,ultraboost,adidas,Ultraboost,82,83,7,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1358,8 +1358,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-07,nike,air-max-97,Nike,Air Max 97,79.95,79.95,6,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-07,nike,air-max-plus,Nike,Air Max Plus,84.95,89.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-07,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-07,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-07,nike,p-6000,Nike,P-6000,83.95,83.95,20,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-07,nike,dunk-low,Nike,Dunk Low,89.5,89.5,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-07,nike,p-6000,Nike,P-6000,40,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-07,nike,pegasus,Nike,Pegasus,99.95,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-07,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-07,puma,palermo,PUMA,Palermo,32.95,32.95,12,https://sneakerpicks.nl/merken/puma/palermo
@@ -1373,7 +1373,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-08,adidas,gazelle,adidas,Gazelle,43.95,47,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-08,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-08,adidas,samba,adidas,Samba,55,55,19,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-08,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-08,adidas,samba-og,adidas,Samba OG,64,64.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-08,adidas,sl-72,adidas,SL 72,39.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-08,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-08,adidas,ultraboost,adidas,Ultraboost,82,83,7,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1399,8 +1399,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-08,nike,air-max-97,Nike,Air Max 97,79.95,79.95,5,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-08,nike,air-max-plus,Nike,Air Max Plus,84.95,87.49,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-08,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-08,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-08,nike,p-6000,Nike,P-6000,83.95,83.95,20,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-08,nike,dunk-low,Nike,Dunk Low,89.5,89.5,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-08,nike,p-6000,Nike,P-6000,40,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-08,nike,pegasus,Nike,Pegasus,99.95,97,13,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-08,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-08,puma,palermo,PUMA,Palermo,32.95,32.95,11,https://sneakerpicks.nl/merken/puma/palermo
@@ -1414,7 +1414,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-09,adidas,gazelle,adidas,Gazelle,43.95,47,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-09,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-09,adidas,samba,adidas,Samba,55,55,19,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-09,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-09,adidas,samba-og,adidas,Samba OG,64,64.98,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-09,adidas,sl-72,adidas,SL 72,39.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-09,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-09,adidas,ultraboost,adidas,Ultraboost,52.99,83,8,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1440,8 +1440,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-09,nike,air-max-97,Nike,Air Max 97,79.95,79.95,5,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-09,nike,air-max-plus,Nike,Air Max Plus,84.95,84.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-09,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-09,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-09,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-09,nike,dunk-low,Nike,Dunk Low,89.5,89.5,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-09,nike,p-6000,Nike,P-6000,59.95,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-09,nike,pegasus,Nike,Pegasus,99.95,97,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-09,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-09,puma,palermo,PUMA,Palermo,32.95,32.95,12,https://sneakerpicks.nl/merken/puma/palermo
@@ -1455,7 +1455,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-10,adidas,gazelle,adidas,Gazelle,43.95,47,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-10,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-10,adidas,samba,adidas,Samba,55,55,19,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-10,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-10,adidas,samba-og,adidas,Samba OG,64,64.98,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-10,adidas,sl-72,adidas,SL 72,39.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-10,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-10,adidas,ultraboost,adidas,Ultraboost,52.99,83,8,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1481,8 +1481,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-10,nike,air-max-97,Nike,Air Max 97,79.95,79.95,5,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-10,nike,air-max-plus,Nike,Air Max Plus,84.95,84.97,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-10,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-10,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-10,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-10,nike,dunk-low,Nike,Dunk Low,89.5,89.5,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-10,nike,p-6000,Nike,P-6000,56,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-10,nike,pegasus,Nike,Pegasus,98,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-10,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-10,puma,palermo,PUMA,Palermo,35.49,32.95,12,https://sneakerpicks.nl/merken/puma/palermo
@@ -1496,7 +1496,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-11,adidas,gazelle,adidas,Gazelle,43.95,47,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-11,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-11,adidas,samba,adidas,Samba,48,55,19,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-11,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-11,adidas,samba-og,adidas,Samba OG,64,64.98,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-11,adidas,sl-72,adidas,SL 72,39.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-11,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-11,adidas,ultraboost,adidas,Ultraboost,83.3,83,7,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1522,8 +1522,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-11,nike,air-max-97,Nike,Air Max 97,79.95,79.95,5,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-11,nike,air-max-plus,Nike,Air Max Plus,84.95,84.95,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-11,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-11,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-11,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-11,nike,dunk-low,Nike,Dunk Low,89.5,89.5,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-11,nike,p-6000,Nike,P-6000,56,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-11,nike,pegasus,Nike,Pegasus,97,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-11,nike,vomero-5,Nike,Vomero 5,60,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-11,puma,palermo,PUMA,Palermo,35.49,32.95,11,https://sneakerpicks.nl/merken/puma/palermo
@@ -1537,7 +1537,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-12,adidas,gazelle,adidas,Gazelle,43.95,45.48,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-12,adidas,handball-spezial,adidas,Handball Spezial,49.95,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-12,adidas,samba,adidas,Samba,48,55,19,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-12,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-12,adidas,samba-og,adidas,Samba OG,64,64.98,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-12,adidas,sl-72,adidas,SL 72,39.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-12,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-12,adidas,ultraboost,adidas,Ultraboost,82,83,7,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1562,8 +1562,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-12,nike,air-max-97,Nike,Air Max 97,79.95,79.95,5,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-12,nike,air-max-plus,Nike,Air Max Plus,89.99,84.97,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-12,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-12,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-12,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-12,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-12,nike,p-6000,Nike,P-6000,50,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-12,nike,pegasus,Nike,Pegasus,97,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-12,nike,vomero-5,Nike,Vomero 5,60,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-12,puma,palermo,PUMA,Palermo,35.49,32.95,11,https://sneakerpicks.nl/merken/puma/palermo
@@ -1577,7 +1577,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-13,adidas,gazelle,adidas,Gazelle,43.95,43.95,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-13,adidas,handball-spezial,adidas,Handball Spezial,48.75,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-13,adidas,samba,adidas,Samba,42,55,20,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-13,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-13,adidas,samba-og,adidas,Samba OG,63.7,64.98,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-13,adidas,sl-72,adidas,SL 72,39.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-13,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-13,adidas,ultraboost,adidas,Ultraboost,72,83,7,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1602,8 +1602,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-13,nike,air-max-97,Nike,Air Max 97,79.95,79.95,6,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-13,nike,air-max-plus,Nike,Air Max Plus,89.99,84.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-13,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-13,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-13,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-13,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-13,nike,p-6000,Nike,P-6000,50,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-13,nike,pegasus,Nike,Pegasus,99.95,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-13,nike,vomero-5,Nike,Vomero 5,60,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-13,puma,palermo,PUMA,Palermo,31.95,32.95,12,https://sneakerpicks.nl/merken/puma/palermo
@@ -1617,7 +1617,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-14,adidas,gazelle,adidas,Gazelle,43.95,43.95,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-14,adidas,handball-spezial,adidas,Handball Spezial,40,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-14,adidas,samba,adidas,Samba,42,55,20,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-14,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-14,adidas,samba-og,adidas,Samba OG,63.7,64.98,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-14,adidas,sl-72,adidas,SL 72,39.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-14,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-14,adidas,ultraboost,adidas,Ultraboost,52.99,83,8,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1643,8 +1643,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-14,nike,air-max-97,Nike,Air Max 97,79.95,79.95,5,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-14,nike,air-max-plus,Nike,Air Max Plus,90,87.49,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-14,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-14,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-14,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-14,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-14,nike,p-6000,Nike,P-6000,61.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-14,nike,pegasus,Nike,Pegasus,99.95,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-14,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-14,puma,palermo,PUMA,Palermo,31.95,32.95,12,https://sneakerpicks.nl/merken/puma/palermo
@@ -1658,7 +1658,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-15,adidas,gazelle,adidas,Gazelle,43.95,43.95,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-15,adidas,handball-spezial,adidas,Handball Spezial,40,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-15,adidas,samba,adidas,Samba,42,55,20,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-15,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-15,adidas,samba-og,adidas,Samba OG,63.7,64.98,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-15,adidas,sl-72,adidas,SL 72,39.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-15,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-15,adidas,ultraboost,adidas,Ultraboost,52.99,83,8,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1684,8 +1684,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-15,nike,air-max-97,Nike,Air Max 97,79.95,79.95,6,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-15,nike,air-max-plus,Nike,Air Max Plus,90,89.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-15,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-15,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-15,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-15,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-15,nike,p-6000,Nike,P-6000,61.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-15,nike,pegasus,Nike,Pegasus,99.95,97,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-15,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-15,puma,palermo,PUMA,Palermo,31.95,32.95,13,https://sneakerpicks.nl/merken/puma/palermo
@@ -1699,7 +1699,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-16,adidas,gazelle,adidas,Gazelle,43.95,43.95,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-16,adidas,handball-spezial,adidas,Handball Spezial,40,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-16,adidas,samba,adidas,Samba,42,55,20,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-16,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-16,adidas,samba-og,adidas,Samba OG,63.7,64.98,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-16,adidas,sl-72,adidas,SL 72,39.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-16,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-16,adidas,ultraboost,adidas,Ultraboost,52.99,83,8,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1725,8 +1725,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-16,nike,air-max-97,Nike,Air Max 97,64.95,79.95,6,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-16,nike,air-max-plus,Nike,Air Max Plus,90,89.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-16,nike,dunk-high,Nike,Dunk High,47.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-16,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-16,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-16,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-16,nike,p-6000,Nike,P-6000,61.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-16,nike,pegasus,Nike,Pegasus,99.95,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-16,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-16,puma,palermo,PUMA,Palermo,31.95,32.95,13,https://sneakerpicks.nl/merken/puma/palermo
@@ -1740,7 +1740,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-17,adidas,gazelle,adidas,Gazelle,43.95,43.95,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-17,adidas,handball-spezial,adidas,Handball Spezial,40,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-17,adidas,samba,adidas,Samba,42,55,20,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-17,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-17,adidas,samba-og,adidas,Samba OG,63.7,64.98,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-17,adidas,sl-72,adidas,SL 72,39.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-17,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-17,adidas,ultraboost,adidas,Ultraboost,52.99,82.5,8,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1766,8 +1766,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-17,nike,air-max-97,Nike,Air Max 97,64.95,79.95,6,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-17,nike,air-max-plus,Nike,Air Max Plus,90,89.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-17,nike,dunk-high,Nike,Dunk High,47.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-17,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-17,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-17,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-17,nike,p-6000,Nike,P-6000,60,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-17,nike,pegasus,Nike,Pegasus,97,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-17,nike,vomero-5,Nike,Vomero 5,59.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-17,puma,palermo,PUMA,Palermo,31.95,32.95,13,https://sneakerpicks.nl/merken/puma/palermo
@@ -1781,7 +1781,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-18,adidas,gazelle,adidas,Gazelle,43.95,43.95,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-18,adidas,handball-spezial,adidas,Handball Spezial,40,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-18,adidas,samba,adidas,Samba,42,55,20,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-18,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-18,adidas,samba-og,adidas,Samba OG,63.7,64.98,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-18,adidas,sl-72,adidas,SL 72,39.95,44.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-18,adidas,superstar,adidas,Superstar,50,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-18,adidas,ultraboost,adidas,Ultraboost,52.99,82,8,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1807,8 +1807,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-18,nike,air-max-97,Nike,Air Max 97,64.95,79.95,6,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-18,nike,air-max-plus,Nike,Air Max Plus,90,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-18,nike,dunk-high,Nike,Dunk High,47.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-18,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-18,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-18,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-18,nike,p-6000,Nike,P-6000,55.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-18,nike,pegasus,Nike,Pegasus,97,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-18,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-18,puma,palermo,PUMA,Palermo,31.95,32.95,13,https://sneakerpicks.nl/merken/puma/palermo
@@ -1822,7 +1822,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-19,adidas,gazelle,adidas,Gazelle,43.95,43.95,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-19,adidas,handball-spezial,adidas,Handball Spezial,40,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-19,adidas,samba,adidas,Samba,42,55,20,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-19,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-19,adidas,samba-og,adidas,Samba OG,63.7,64.49,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-19,adidas,sl-72,adidas,SL 72,39.95,42.45,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-19,adidas,superstar,adidas,Superstar,55,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-19,adidas,ultraboost,adidas,Ultraboost,52.99,82,8,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1848,8 +1848,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-19,nike,air-max-97,Nike,Air Max 97,64.95,79.95,5,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-19,nike,air-max-plus,Nike,Air Max Plus,90,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-19,nike,dunk-high,Nike,Dunk High,47.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-19,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-19,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-19,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-19,nike,p-6000,Nike,P-6000,55.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-19,nike,pegasus,Nike,Pegasus,99,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-19,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-19,puma,palermo,PUMA,Palermo,31.95,32.95,12,https://sneakerpicks.nl/merken/puma/palermo
@@ -1863,7 +1863,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-20,adidas,gazelle,adidas,Gazelle,43.95,43.95,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-20,adidas,handball-spezial,adidas,Handball Spezial,40,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-20,adidas,samba,adidas,Samba,42,55,20,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-20,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-20,adidas,samba-og,adidas,Samba OG,63.04,64,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-20,adidas,sl-72,adidas,SL 72,31.84,39.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-20,adidas,superstar,adidas,Superstar,48.74,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-20,adidas,ultraboost,adidas,Ultraboost,52.99,82,9,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1889,8 +1889,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-20,nike,air-max-97,Nike,Air Max 97,64.95,79.95,5,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-20,nike,air-max-plus,Nike,Air Max Plus,90,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-20,nike,dunk-high,Nike,Dunk High,47.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-20,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-20,nike,p-6000,Nike,P-6000,83.95,83.95,19,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-20,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-20,nike,p-6000,Nike,P-6000,55.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-20,nike,pegasus,Nike,Pegasus,97.49,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-20,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-20,puma,palermo,PUMA,Palermo,31.95,32.95,13,https://sneakerpicks.nl/merken/puma/palermo
@@ -1904,7 +1904,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-21,adidas,gazelle,adidas,Gazelle,43.95,43.95,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-21,adidas,handball-spezial,adidas,Handball Spezial,24,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-21,adidas,samba,adidas,Samba,42,55,20,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-21,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-21,adidas,samba-og,adidas,Samba OG,63.04,64,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-21,adidas,sl-72,adidas,SL 72,31.84,39.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-21,adidas,superstar,adidas,Superstar,48.74,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-21,adidas,ultraboost,adidas,Ultraboost,52.99,82,9,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1930,8 +1930,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-21,nike,air-max-97,Nike,Air Max 97,64.95,79.95,6,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-21,nike,air-max-plus,Nike,Air Max Plus,90,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-21,nike,dunk-high,Nike,Dunk High,47.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-21,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-21,nike,p-6000,Nike,P-6000,83.95,83.95,18,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-21,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-21,nike,p-6000,Nike,P-6000,55.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-21,nike,pegasus,Nike,Pegasus,97.49,97.25,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-21,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-21,puma,palermo,PUMA,Palermo,31.95,32.95,12,https://sneakerpicks.nl/merken/puma/palermo
@@ -1945,7 +1945,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-22,adidas,gazelle,adidas,Gazelle,43.95,43.95,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-22,adidas,handball-spezial,adidas,Handball Spezial,46.79,49.95,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-22,adidas,samba,adidas,Samba,42,55,20,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-22,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-22,adidas,samba-og,adidas,Samba OG,63.04,64,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-22,adidas,sl-72,adidas,SL 72,31.84,39.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-22,adidas,superstar,adidas,Superstar,48.74,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-22,adidas,ultraboost,adidas,Ultraboost,52.99,82,9,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -1971,8 +1971,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-22,nike,air-max-97,Nike,Air Max 97,64.95,79.95,7,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-22,nike,air-max-plus,Nike,Air Max Plus,90,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-22,nike,dunk-high,Nike,Dunk High,47.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-22,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-22,nike,p-6000,Nike,P-6000,83.95,83.95,18,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-22,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-22,nike,p-6000,Nike,P-6000,55.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-22,nike,pegasus,Nike,Pegasus,96,97.25,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-22,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-22,puma,palermo,PUMA,Palermo,31.95,32.95,13,https://sneakerpicks.nl/merken/puma/palermo
@@ -1986,7 +1986,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-23,adidas,gazelle,adidas,Gazelle,43.95,43.95,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-23,adidas,handball-spezial,adidas,Handball Spezial,46.79,49.35,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-23,adidas,samba,adidas,Samba,42,55,20,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-23,adidas,samba-og,adidas,Samba OG,65.99,65.99,20,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-23,adidas,samba-og,adidas,Samba OG,63.04,64,20,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-23,adidas,sl-72,adidas,SL 72,31.84,39.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-23,adidas,superstar,adidas,Superstar,48.74,50,15,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-23,adidas,ultraboost,adidas,Ultraboost,52.99,82,9,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -2012,8 +2012,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-23,nike,air-max-97,Nike,Air Max 97,64.95,79.95,7,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-23,nike,air-max-plus,Nike,Air Max Plus,90,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-23,nike,dunk-high,Nike,Dunk High,47.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-23,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-23,nike,p-6000,Nike,P-6000,83.95,83.95,18,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-23,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-23,nike,p-6000,Nike,P-6000,55.99,47,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-23,nike,pegasus,Nike,Pegasus,96,97.25,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-23,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-23,puma,palermo,PUMA,Palermo,31.95,32.95,13,https://sneakerpicks.nl/merken/puma/palermo
@@ -2027,7 +2027,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-24,adidas,gazelle,adidas,Gazelle,43.95,43.95,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-24,adidas,handball-spezial,adidas,Handball Spezial,46.79,47.77,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-24,adidas,samba,adidas,Samba,42,55,21,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-24,adidas,samba-og,adidas,Samba OG,65.99,65.99,21,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-24,adidas,samba-og,adidas,Samba OG,63.04,64,21,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-24,adidas,sl-72,adidas,SL 72,31.84,39.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-24,adidas,superstar,adidas,Superstar,50.69,50,16,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-24,adidas,ultraboost,adidas,Ultraboost,52.99,82,9,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -2052,8 +2052,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-24,nike,air-max-97,Nike,Air Max 97,64.95,79.95,8,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-24,nike,air-max-plus,Nike,Air Max Plus,90,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-24,nike,dunk-high,Nike,Dunk High,47.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-24,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-24,nike,p-6000,Nike,P-6000,83.95,83.95,17,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-24,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-24,nike,p-6000,Nike,P-6000,53.95,50,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-24,nike,pegasus,Nike,Pegasus,96,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-24,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-24,puma,palermo,PUMA,Palermo,31.95,32.95,13,https://sneakerpicks.nl/merken/puma/palermo
@@ -2067,7 +2067,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-25,adidas,gazelle,adidas,Gazelle,43.95,43.95,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-25,adidas,handball-spezial,adidas,Handball Spezial,40,46.79,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-25,adidas,samba,adidas,Samba,42,51.5,21,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-25,adidas,samba-og,adidas,Samba OG,65.99,65.99,21,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-25,adidas,samba-og,adidas,Samba OG,63.04,64,21,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-25,adidas,sl-72,adidas,SL 72,31.84,39.95,13,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-25,adidas,superstar,adidas,Superstar,50.69,50,16,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-25,adidas,ultraboost,adidas,Ultraboost,52.99,77,9,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -2092,8 +2092,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-25,nike,air-max-97,Nike,Air Max 97,64.95,79.95,8,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-25,nike,air-max-plus,Nike,Air Max Plus,90,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-25,nike,dunk-high,Nike,Dunk High,47.95,49.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-25,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-25,nike,p-6000,Nike,P-6000,83.95,83.95,17,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-25,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-25,nike,p-6000,Nike,P-6000,50,50,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-25,nike,pegasus,Nike,Pegasus,96,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-25,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-25,puma,palermo,PUMA,Palermo,31.95,32.95,13,https://sneakerpicks.nl/merken/puma/palermo
@@ -2107,7 +2107,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-26,adidas,gazelle,adidas,Gazelle,43.95,43.95,18,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-26,adidas,handball-spezial,adidas,Handball Spezial,40,46.79,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-26,adidas,samba,adidas,Samba,42,48,21,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-26,adidas,samba-og,adidas,Samba OG,65.99,65.99,21,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-26,adidas,samba-og,adidas,Samba OG,63.04,64,21,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-26,adidas,sl-72,adidas,SL 72,31.84,39.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-26,adidas,superstar,adidas,Superstar,50,50,16,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-26,adidas,ultraboost,adidas,Ultraboost,52.99,62.5,9,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -2131,8 +2131,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-26,nike,air-max-97,Nike,Air Max 97,64.95,79.95,8,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-26,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-26,nike,dunk-high,Nike,Dunk High,47.95,49.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-26,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-26,nike,p-6000,Nike,P-6000,83.95,83.95,17,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-26,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-26,nike,p-6000,Nike,P-6000,50,50,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-26,nike,pegasus,Nike,Pegasus,97.49,97.25,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-26,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-26,puma,palermo,PUMA,Palermo,31.95,32.95,12,https://sneakerpicks.nl/merken/puma/palermo
@@ -2146,7 +2146,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-27,adidas,gazelle,adidas,Gazelle,43.95,43.95,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-27,adidas,handball-spezial,adidas,Handball Spezial,40,43.4,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-27,adidas,samba,adidas,Samba,42,45,21,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-27,adidas,samba-og,adidas,Samba OG,65.99,65.99,21,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-27,adidas,samba-og,adidas,Samba OG,63.04,63.85,21,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-27,adidas,sl-72,adidas,SL 72,29.39,39.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-27,adidas,superstar,adidas,Superstar,50,50,16,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-27,adidas,ultraboost,adidas,Ultraboost,52.99,52.99,9,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -2170,8 +2170,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-27,nike,air-max-97,Nike,Air Max 97,100,79.95,7,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-27,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-27,nike,dunk-high,Nike,Dunk High,47.95,49.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-27,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-27,nike,p-6000,Nike,P-6000,83.95,83.95,18,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-27,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-27,nike,p-6000,Nike,P-6000,55.99,51.98,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-27,nike,pegasus,Nike,Pegasus,97,97.25,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-27,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-27,puma,palermo,PUMA,Palermo,31.95,32.45,13,https://sneakerpicks.nl/merken/puma/palermo
@@ -2185,7 +2185,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-28,adidas,gazelle,adidas,Gazelle,43.95,43.95,20,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-28,adidas,handball-spezial,adidas,Handball Spezial,40,40,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-28,adidas,samba,adidas,Samba,42,42,21,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-28,adidas,samba-og,adidas,Samba OG,65.99,65.99,21,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-28,adidas,samba-og,adidas,Samba OG,63.7,63.7,21,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-28,adidas,sl-72,adidas,SL 72,29.39,39.95,15,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-28,adidas,superstar,adidas,Superstar,50,50,16,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-28,adidas,ultraboost,adidas,Ultraboost,52.99,52.99,9,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -2209,8 +2209,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-28,nike,air-max-97,Nike,Air Max 97,100,79.95,7,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-28,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-28,nike,dunk-high,Nike,Dunk High,47.95,49.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-28,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-28,nike,p-6000,Nike,P-6000,83.95,83.95,18,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-28,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-28,nike,p-6000,Nike,P-6000,59.99,54.97,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-28,nike,pegasus,Nike,Pegasus,97,97.25,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-28,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-28,puma,palermo,PUMA,Palermo,31.95,31.95,13,https://sneakerpicks.nl/merken/puma/palermo
@@ -2224,7 +2224,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-29,adidas,gazelle,adidas,Gazelle,42,43.95,20,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-29,adidas,handball-spezial,adidas,Handball Spezial,40,40,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-29,adidas,samba,adidas,Samba,42,42,21,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-29,adidas,samba-og,adidas,Samba OG,65.99,65.99,21,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-29,adidas,samba-og,adidas,Samba OG,63,63.7,21,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-29,adidas,sl-72,adidas,SL 72,29.39,39.95,15,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-29,adidas,superstar,adidas,Superstar,50.39,50,16,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-29,adidas,ultraboost,adidas,Ultraboost,52.99,52.99,9,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -2248,8 +2248,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-29,nike,air-max-97,Nike,Air Max 97,100,79.95,8,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-29,nike,air-max-plus,Nike,Air Max Plus,89.95,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-29,nike,dunk-high,Nike,Dunk High,47.95,49.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-29,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-29,nike,p-6000,Nike,P-6000,83.95,83.95,18,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-29,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-29,nike,p-6000,Nike,P-6000,55.99,55.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-29,nike,pegasus,Nike,Pegasus,98,97.25,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-29,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-29,puma,palermo,PUMA,Palermo,31.95,31.95,13,https://sneakerpicks.nl/merken/puma/palermo
@@ -2262,7 +2262,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-30,adidas,gazelle,adidas,Gazelle,42,43.95,20,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-11-30,adidas,handball-spezial,adidas,Handball Spezial,40,40,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-11-30,adidas,samba,adidas,Samba,42,42,21,https://sneakerpicks.nl/merken/adidas/samba
-2026-11-30,adidas,samba-og,adidas,Samba OG,65.99,65.99,21,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-11-30,adidas,samba-og,adidas,Samba OG,63,63.7,21,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-11-30,adidas,sl-72,adidas,SL 72,40,39.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-11-30,adidas,superstar,adidas,Superstar,50.39,50,16,https://sneakerpicks.nl/merken/adidas/superstar
 2026-11-30,adidas,ultraboost,adidas,Ultraboost,52.99,52.99,9,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -2286,8 +2286,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-30,nike,air-max-97,Nike,Air Max 97,100,79.95,7,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-11-30,nike,air-max-plus,Nike,Air Max Plus,89.99,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-30,nike,dunk-high,Nike,Dunk High,47.95,48.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-30,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-11-30,nike,p-6000,Nike,P-6000,83.99,83.95,18,https://sneakerpicks.nl/merken/nike/p-6000
+2026-11-30,nike,dunk-low,Nike,Dunk Low,89,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-30,nike,p-6000,Nike,P-6000,55.99,55.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-30,nike,pegasus,Nike,Pegasus,98,97.49,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-30,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-11-30,puma,palermo,PUMA,Palermo,31.95,31.95,13,https://sneakerpicks.nl/merken/puma/palermo
@@ -2300,7 +2300,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-01,adidas,gazelle,adidas,Gazelle,42,43.95,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-12-01,adidas,handball-spezial,adidas,Handball Spezial,40,40,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-12-01,adidas,samba,adidas,Samba,42,42,21,https://sneakerpicks.nl/merken/adidas/samba
-2026-12-01,adidas,samba-og,adidas,Samba OG,65.99,65.99,21,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-12-01,adidas,samba-og,adidas,Samba OG,63,63.7,21,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-12-01,adidas,sl-72,adidas,SL 72,40,39.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-12-01,adidas,superstar,adidas,Superstar,50.39,50,16,https://sneakerpicks.nl/merken/adidas/superstar
 2026-12-01,adidas,ultraboost,adidas,Ultraboost,52.99,52.99,9,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -2324,8 +2324,8 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-01,nike,air-max-97,Nike,Air Max 97,100,79.95,7,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-12-01,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-01,nike,dunk-high,Nike,Dunk High,47.95,47.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-01,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-12-01,nike,p-6000,Nike,P-6000,83.99,83.95,18,https://sneakerpicks.nl/merken/nike/p-6000
+2026-12-01,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-01,nike,p-6000,Nike,P-6000,55.99,55.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-01,nike,pegasus,Nike,Pegasus,99.95,97.49,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-01,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-12-01,puma,palermo,PUMA,Palermo,34.25,31.95,12,https://sneakerpicks.nl/merken/puma/palermo
@@ -2338,7 +2338,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-02,adidas,gazelle,adidas,Gazelle,42,43.95,19,https://sneakerpicks.nl/merken/adidas/gazelle
 2026-12-02,adidas,handball-spezial,adidas,Handball Spezial,40,40,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
 2026-12-02,adidas,samba,adidas,Samba,45,42,21,https://sneakerpicks.nl/merken/adidas/samba
-2026-12-02,adidas,samba-og,adidas,Samba OG,65.99,65.99,21,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-12-02,adidas,samba-og,adidas,Samba OG,63,63.7,21,https://sneakerpicks.nl/merken/adidas/samba-og
 2026-12-02,adidas,sl-72,adidas,SL 72,49.99,39.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
 2026-12-02,adidas,superstar,adidas,Superstar,51,50,16,https://sneakerpicks.nl/merken/adidas/superstar
 2026-12-02,adidas,ultraboost,adidas,Ultraboost,52.99,52.99,9,https://sneakerpicks.nl/merken/adidas/ultraboost
@@ -2353,7 +2353,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-02,new-balance,574,New Balance,574,60.16,59.5,14,https://sneakerpicks.nl/merken/new-balance/574
 2026-12-02,new-balance,740,New Balance,740,50,50,16,https://sneakerpicks.nl/merken/new-balance/740
 2026-12-02,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
-2026-12-02,nike,air-force-1,Nike,Air Force 1,78,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
+2026-12-02,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-02,nike,air-jordan-1,Nike,Air Jordan 1,94.27,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
 2026-12-02,nike,air-max,Nike,Air Max,78.99,78.99,21,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-02,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
@@ -2362,12 +2362,50 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-02,nike,air-max-97,Nike,Air Max 97,100,79.95,8,https://sneakerpicks.nl/merken/nike/air-max-97
 2026-12-02,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-02,nike,dunk-high,Nike,Dunk High,49.95,47.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-02,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
-2026-12-02,nike,p-6000,Nike,P-6000,84,83.95,20,https://sneakerpicks.nl/merken/nike/p-6000
-2026-12-02,nike,pegasus,Nike,Pegasus,99.95,97.75,14,https://sneakerpicks.nl/merken/nike/pegasus
+2026-12-02,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-02,nike,p-6000,Nike,P-6000,60,55.99,20,https://sneakerpicks.nl/merken/nike/p-6000
+2026-12-02,nike,pegasus,Nike,Pegasus,97.99,97.74,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-02,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
 2026-12-02,puma,palermo,PUMA,Palermo,34.25,31.95,12,https://sneakerpicks.nl/merken/puma/palermo
 2026-12-02,puma,speedcat,PUMA,Speedcat,36.95,36.95,11,https://sneakerpicks.nl/merken/puma/speedcat
 2026-12-02,puma,suede,PUMA,Suede,36.99,32.95,16,https://sneakerpicks.nl/merken/puma/suede
 2026-12-02,vans,old-skool,Vans,Old Skool,40,40,21,https://sneakerpicks.nl/merken/vans/old-skool
 2026-12-02,vans,sk8-hi,Vans,Sk8-Hi,42.99,42.99,7,https://sneakerpicks.nl/merken/vans/sk8-hi
+2026-12-03,adidas,campus,adidas,Campus,39.99,44.99,12,https://sneakerpicks.nl/merken/adidas/campus
+2026-12-03,adidas,campus-00s,adidas,Campus 00s,68,67.75,16,https://sneakerpicks.nl/merken/adidas/campus-00s
+2026-12-03,adidas,gazelle,adidas,Gazelle,42,43.95,19,https://sneakerpicks.nl/merken/adidas/gazelle
+2026-12-03,adidas,handball-spezial,adidas,Handball Spezial,40,40,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
+2026-12-03,adidas,samba,adidas,Samba,45,42,21,https://sneakerpicks.nl/merken/adidas/samba
+2026-12-03,adidas,samba-og,adidas,Samba OG,64,63.7,21,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-12-03,adidas,sl-72,adidas,SL 72,49.99,39.95,14,https://sneakerpicks.nl/merken/adidas/sl-72
+2026-12-03,adidas,superstar,adidas,Superstar,51,50,16,https://sneakerpicks.nl/merken/adidas/superstar
+2026-12-03,adidas,ultraboost,adidas,Ultraboost,52.99,52.99,9,https://sneakerpicks.nl/merken/adidas/ultraboost
+2026-12-03,adidas-originals,handball-spezial,adidas,Handball Spezial,40,40,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
+2026-12-03,asics,gel-1130,ASICS,GEL-1130,98.92,95.2,16,https://sneakerpicks.nl/merken/asics/gel-1130
+2026-12-03,asics,gel-kayano,ASICS,GEL-Kayano,137,127,5,https://sneakerpicks.nl/merken/asics/gel-kayano
+2026-12-03,asics,gel-nyc,ASICS,GEL-NYC,98,72.5,21,https://sneakerpicks.nl/merken/asics/gel-nyc
+2026-12-03,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
+2026-12-03,converse,chuck-70,Converse,Chuck 70,45,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-03,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
+2026-12-03,new-balance,530,New Balance,530,47.96,47.99,15,https://sneakerpicks.nl/merken/new-balance/530
+2026-12-03,new-balance,574,New Balance,574,50.52,59.5,14,https://sneakerpicks.nl/merken/new-balance/574
+2026-12-03,new-balance,740,New Balance,740,50,50,15,https://sneakerpicks.nl/merken/new-balance/740
+2026-12-03,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
+2026-12-03,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
+2026-12-03,nike,air-jordan-1,Nike,Air Jordan 1,94.27,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
+2026-12-03,nike,air-max,Nike,Air Max,78.99,78.99,21,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-03,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
+2026-12-03,nike,air-max-90,Nike,Air Max 90,129.5,129.5,20,https://sneakerpicks.nl/merken/nike/air-max-90
+2026-12-03,nike,air-max-95,Nike,Air Max 95,79.99,81.89,13,https://sneakerpicks.nl/merken/nike/air-max-95
+2026-12-03,nike,air-max-97,Nike,Air Max 97,80.89,79.95,8,https://sneakerpicks.nl/merken/nike/air-max-97
+2026-12-03,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
+2026-12-03,nike,dunk-high,Nike,Dunk High,49.95,47.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
+2026-12-03,nike,dunk-low,Nike,Dunk Low,89.5,89.5,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-03,nike,p-6000,Nike,P-6000,60,55.99,20,https://sneakerpicks.nl/merken/nike/p-6000
+2026-12-03,nike,pegasus,Nike,Pegasus,97.99,97.99,14,https://sneakerpicks.nl/merken/nike/pegasus
+2026-12-03,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
+2026-12-03,puma,palermo,PUMA,Palermo,34.25,31.95,11,https://sneakerpicks.nl/merken/puma/palermo
+2026-12-03,puma,speedcat,PUMA,Speedcat,36.95,36.95,12,https://sneakerpicks.nl/merken/puma/speedcat
+2026-12-03,puma,suede,PUMA,Suede,36.99,34.97,14,https://sneakerpicks.nl/merken/puma/suede
+2026-12-03,vans,old-skool,Vans,Old Skool,40,40,21,https://sneakerpicks.nl/merken/vans/old-skool
+2026-12-03,vans,sk8-hi,Vans,Sk8-Hi,42.99,42.99,6,https://sneakerpicks.nl/merken/vans/sk8-hi
