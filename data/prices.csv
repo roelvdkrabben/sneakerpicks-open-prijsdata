@@ -26,7 +26,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-01,new-balance,9060,New Balance,9060,33.99,50.74,7,https://sneakerpicks.nl/merken/new-balance/9060
 2026-07-01,nike,air-force-1,Nike,Air Force 1,79,79,8,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-07-01,nike,air-jordan-1,Nike,Air Jordan 1,92.06,92.06,6,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-07-01,nike,air-max,Nike,Air Max,79.99,79.95,5,https://sneakerpicks.nl/merken/nike/air-max
+2026-07-01,nike,air-max,Nike,Air Max,78.99,79,5,https://sneakerpicks.nl/merken/nike/air-max
 2026-07-01,nike,air-max-1,Nike,Air Max 1,89.99,89,7,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-07-01,nike,air-max-270,Nike,Air Max 270,97,97,4,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-07-01,nike,air-max-90,Nike,Air Max 90,129.95,129,6,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -35,7 +35,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-01,nike,air-max-plus,Nike,Air Max Plus,99.99,99.99,2,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-07-01,nike,cortez,Nike,Cortez,40,40,3,https://sneakerpicks.nl/merken/nike/cortez
 2026-07-01,nike,dunk-high,Nike,Dunk High,80,74,4,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-07-01,nike,dunk-low,Nike,Dunk Low,79.99,79.99,7,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-07-01,nike,dunk-low,Nike,Dunk Low,53.96,53.96,7,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-07-01,nike,p-6000,Nike,P-6000,69,59.99,4,https://sneakerpicks.nl/merken/nike/p-6000
 2026-07-01,nike,pegasus,Nike,Pegasus,100,100,5,https://sneakerpicks.nl/merken/nike/pegasus
 2026-07-01,nike,vomero-5,Nike,Vomero 5,69.99,69,3,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -72,7 +72,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-02,new-balance,9060,New Balance,9060,39.99,50.72,7,https://sneakerpicks.nl/merken/new-balance/9060
 2026-07-02,nike,air-force-1,Nike,Air Force 1,79,79,8,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-07-02,nike,air-jordan-1,Nike,Air Jordan 1,93.95,92.06,6,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-07-02,nike,air-max,Nike,Air Max,79.99,79.95,5,https://sneakerpicks.nl/merken/nike/air-max
+2026-07-02,nike,air-max,Nike,Air Max,78.99,79,5,https://sneakerpicks.nl/merken/nike/air-max
 2026-07-02,nike,air-max-1,Nike,Air Max 1,94.99,89,7,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-07-02,nike,air-max-270,Nike,Air Max 270,109,97,4,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-07-02,nike,air-max-90,Nike,Air Max 90,129,129,6,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -81,7 +81,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-02,nike,air-max-plus,Nike,Air Max Plus,69,99.99,2,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-07-02,nike,cortez,Nike,Cortez,40,40,3,https://sneakerpicks.nl/merken/nike/cortez
 2026-07-02,nike,dunk-high,Nike,Dunk High,99.49,74,4,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-07-02,nike,dunk-low,Nike,Dunk Low,79.99,79.99,7,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-07-02,nike,dunk-low,Nike,Dunk Low,53.96,53.96,7,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-07-02,nike,p-6000,Nike,P-6000,69,59.99,4,https://sneakerpicks.nl/merken/nike/p-6000
 2026-07-02,nike,pegasus,Nike,Pegasus,100,100,5,https://sneakerpicks.nl/merken/nike/pegasus
 2026-07-02,nike,vomero-5,Nike,Vomero 5,68,69,3,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -118,7 +118,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-03,new-balance,9060,New Balance,9060,58.9,50.72,7,https://sneakerpicks.nl/merken/new-balance/9060
 2026-07-03,nike,air-force-1,Nike,Air Force 1,79,79,8,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-07-03,nike,air-jordan-1,Nike,Air Jordan 1,92.06,92.06,6,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-07-03,nike,air-max,Nike,Air Max,79.99,79.95,5,https://sneakerpicks.nl/merken/nike/air-max
+2026-07-03,nike,air-max,Nike,Air Max,78.99,79,5,https://sneakerpicks.nl/merken/nike/air-max
 2026-07-03,nike,air-max-1,Nike,Air Max 1,99,89,7,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-07-03,nike,air-max-270,Nike,Air Max 270,97,97,4,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-07-03,nike,air-max-90,Nike,Air Max 90,129,129,6,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -127,7 +127,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-03,nike,air-max-plus,Nike,Air Max Plus,99.99,99.99,2,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-07-03,nike,cortez,Nike,Cortez,40,40,3,https://sneakerpicks.nl/merken/nike/cortez
 2026-07-03,nike,dunk-high,Nike,Dunk High,74,74,4,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-07-03,nike,dunk-low,Nike,Dunk Low,79.99,79.99,7,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-07-03,nike,dunk-low,Nike,Dunk Low,53.96,53.96,7,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-07-03,nike,p-6000,Nike,P-6000,69.99,59.99,4,https://sneakerpicks.nl/merken/nike/p-6000
 2026-07-03,nike,pegasus,Nike,Pegasus,100,100,5,https://sneakerpicks.nl/merken/nike/pegasus
 2026-07-03,nike,vomero-5,Nike,Vomero 5,68,69,3,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -164,7 +164,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-04,new-balance,9060,New Balance,9060,58.9,50.72,7,https://sneakerpicks.nl/merken/new-balance/9060
 2026-07-04,nike,air-force-1,Nike,Air Force 1,79,79,8,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-07-04,nike,air-jordan-1,Nike,Air Jordan 1,94,92.06,6,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-07-04,nike,air-max,Nike,Air Max,79.99,79.97,5,https://sneakerpicks.nl/merken/nike/air-max
+2026-07-04,nike,air-max,Nike,Air Max,78.99,79,5,https://sneakerpicks.nl/merken/nike/air-max
 2026-07-04,nike,air-max-1,Nike,Air Max 1,89.99,89,7,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-07-04,nike,air-max-270,Nike,Air Max 270,109,97,4,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-07-04,nike,air-max-90,Nike,Air Max 90,129,129,6,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -173,7 +173,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-04,nike,air-max-plus,Nike,Air Max Plus,99.99,99.99,2,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-07-04,nike,cortez,Nike,Cortez,40,40,3,https://sneakerpicks.nl/merken/nike/cortez
 2026-07-04,nike,dunk-high,Nike,Dunk High,74,74,4,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-07-04,nike,dunk-low,Nike,Dunk Low,79.99,79.99,7,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-07-04,nike,dunk-low,Nike,Dunk Low,53.96,53.96,7,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-07-04,nike,p-6000,Nike,P-6000,69.99,59.99,4,https://sneakerpicks.nl/merken/nike/p-6000
 2026-07-04,nike,pegasus,Nike,Pegasus,100,100,5,https://sneakerpicks.nl/merken/nike/pegasus
 2026-07-04,nike,vomero-5,Nike,Vomero 5,90,69,3,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -210,7 +210,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-05,new-balance,9060,New Balance,9060,39.99,50.71,7,https://sneakerpicks.nl/merken/new-balance/9060
 2026-07-05,nike,air-force-1,Nike,Air Force 1,79,79,8,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-07-05,nike,air-jordan-1,Nike,Air Jordan 1,92.06,92.06,6,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-07-05,nike,air-max,Nike,Air Max,79.99,79.99,5,https://sneakerpicks.nl/merken/nike/air-max
+2026-07-05,nike,air-max,Nike,Air Max,78.99,79,5,https://sneakerpicks.nl/merken/nike/air-max
 2026-07-05,nike,air-max-1,Nike,Air Max 1,99,89.5,7,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-07-05,nike,air-max-270,Nike,Air Max 270,97,97,4,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-07-05,nike,air-max-90,Nike,Air Max 90,129,129,6,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -219,7 +219,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-05,nike,air-max-plus,Nike,Air Max Plus,99.99,99.99,2,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-07-05,nike,cortez,Nike,Cortez,40,40,3,https://sneakerpicks.nl/merken/nike/cortez
 2026-07-05,nike,dunk-high,Nike,Dunk High,74,74,4,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-07-05,nike,dunk-low,Nike,Dunk Low,79.99,79.99,7,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-07-05,nike,dunk-low,Nike,Dunk Low,53.96,53.96,7,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-07-05,nike,p-6000,Nike,P-6000,69.99,59.99,4,https://sneakerpicks.nl/merken/nike/p-6000
 2026-07-05,nike,pegasus,Nike,Pegasus,100,100,5,https://sneakerpicks.nl/merken/nike/pegasus
 2026-07-05,nike,vomero-5,Nike,Vomero 5,69,69,3,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -256,7 +256,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-06,new-balance,9060,New Balance,9060,58.9,50.71,7,https://sneakerpicks.nl/merken/new-balance/9060
 2026-07-06,nike,air-force-1,Nike,Air Force 1,79,79,8,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-07-06,nike,air-jordan-1,Nike,Air Jordan 1,92.06,92.06,6,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-07-06,nike,air-max,Nike,Air Max,79.99,79.99,5,https://sneakerpicks.nl/merken/nike/air-max
+2026-07-06,nike,air-max,Nike,Air Max,77.54,79,5,https://sneakerpicks.nl/merken/nike/air-max
 2026-07-06,nike,air-max-1,Nike,Air Max 1,99,89.99,7,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-07-06,nike,air-max-270,Nike,Air Max 270,77,97,4,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-07-06,nike,air-max-90,Nike,Air Max 90,129,129,6,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -265,7 +265,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-06,nike,air-max-plus,Nike,Air Max Plus,99.99,99.99,2,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-07-06,nike,cortez,Nike,Cortez,40,40,3,https://sneakerpicks.nl/merken/nike/cortez
 2026-07-06,nike,dunk-high,Nike,Dunk High,99.49,74,4,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-07-06,nike,dunk-low,Nike,Dunk Low,79.99,79.99,7,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-07-06,nike,dunk-low,Nike,Dunk Low,53.96,53.96,7,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-07-06,nike,p-6000,Nike,P-6000,69.99,59.99,4,https://sneakerpicks.nl/merken/nike/p-6000
 2026-07-06,nike,pegasus,Nike,Pegasus,100,100,5,https://sneakerpicks.nl/merken/nike/pegasus
 2026-07-06,nike,vomero-5,Nike,Vomero 5,69,69,3,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -302,7 +302,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-07,new-balance,9060,New Balance,9060,58.9,50.71,7,https://sneakerpicks.nl/merken/new-balance/9060
 2026-07-07,nike,air-force-1,Nike,Air Force 1,79,79,8,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-07-07,nike,air-jordan-1,Nike,Air Jordan 1,92.06,92.06,6,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-07-07,nike,air-max,Nike,Air Max,79.99,79.99,5,https://sneakerpicks.nl/merken/nike/air-max
+2026-07-07,nike,air-max,Nike,Air Max,78.99,79,5,https://sneakerpicks.nl/merken/nike/air-max
 2026-07-07,nike,air-max-1,Nike,Air Max 1,94.99,89.99,7,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-07-07,nike,air-max-270,Nike,Air Max 270,97,97,4,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-07-07,nike,air-max-90,Nike,Air Max 90,129,129,6,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -311,7 +311,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-07,nike,air-max-plus,Nike,Air Max Plus,99.99,99.99,2,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-07-07,nike,cortez,Nike,Cortez,40,40,3,https://sneakerpicks.nl/merken/nike/cortez
 2026-07-07,nike,dunk-high,Nike,Dunk High,74,74,4,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-07-07,nike,dunk-low,Nike,Dunk Low,79.99,79.99,7,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-07-07,nike,dunk-low,Nike,Dunk Low,53.96,53.96,7,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-07-07,nike,p-6000,Nike,P-6000,69.99,59.99,4,https://sneakerpicks.nl/merken/nike/p-6000
 2026-07-07,nike,pegasus,Nike,Pegasus,100,100,5,https://sneakerpicks.nl/merken/nike/pegasus
 2026-07-07,nike,vomero-5,Nike,Vomero 5,69,69,3,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -348,7 +348,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-08,new-balance,9060,New Balance,9060,58.9,50.72,7,https://sneakerpicks.nl/merken/new-balance/9060
 2026-07-08,nike,air-force-1,Nike,Air Force 1,79,79,8,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-07-08,nike,air-jordan-1,Nike,Air Jordan 1,92.06,92.06,6,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-07-08,nike,air-max,Nike,Air Max,79.99,79.99,5,https://sneakerpicks.nl/merken/nike/air-max
+2026-07-08,nike,air-max,Nike,Air Max,78.99,79,5,https://sneakerpicks.nl/merken/nike/air-max
 2026-07-08,nike,air-max-1,Nike,Air Max 1,94.99,89.99,7,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-07-08,nike,air-max-270,Nike,Air Max 270,97,97,4,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-07-08,nike,air-max-90,Nike,Air Max 90,129,129,6,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -357,7 +357,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-07-08,nike,air-max-plus,Nike,Air Max Plus,99.99,99.99,2,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-07-08,nike,cortez,Nike,Cortez,40,40,3,https://sneakerpicks.nl/merken/nike/cortez
 2026-07-08,nike,dunk-high,Nike,Dunk High,74,74,4,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-07-08,nike,dunk-low,Nike,Dunk Low,79.99,79.99,7,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-07-08,nike,dunk-low,Nike,Dunk Low,53.96,53.96,7,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-07-08,nike,p-6000,Nike,P-6000,69.99,60,4,https://sneakerpicks.nl/merken/nike/p-6000
 2026-07-08,nike,pegasus,Nike,Pegasus,100,100,5,https://sneakerpicks.nl/merken/nike/pegasus
 2026-07-08,nike,vomero-5,Nike,Vomero 5,69,69,3,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -394,7 +394,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-16,new-balance,9060,New Balance,9060,41.41,,15,https://sneakerpicks.nl/merken/new-balance/9060
 2026-10-16,nike,air-force-1,Nike,Air Force 1,78,,14,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-10-16,nike,air-jordan-1,Nike,Air Jordan 1,93.95,,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-10-16,nike,air-max,Nike,Air Max,79.99,,12,https://sneakerpicks.nl/merken/nike/air-max
+2026-10-16,nike,air-max,Nike,Air Max,77.95,,12,https://sneakerpicks.nl/merken/nike/air-max
 2026-10-16,nike,air-max-1,Nike,Air Max 1,79.95,,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-10-16,nike,air-max-270,Nike,Air Max 270,79.95,,6,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-10-16,nike,air-max-90,Nike,Air Max 90,129,,15,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -403,7 +403,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-16,nike,air-max-plus,Nike,Air Max Plus,65,,9,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-16,nike,cortez,Nike,Cortez,55,,7,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-16,nike,dunk-high,Nike,Dunk High,49.95,,8,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-16,nike,dunk-low,Nike,Dunk Low,79.99,,11,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-16,nike,dunk-low,Nike,Dunk Low,49.95,,12,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-10-16,nike,p-6000,Nike,P-6000,65,,14,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-16,nike,pegasus,Nike,Pegasus,96,,11,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-16,nike,vomero-5,Nike,Vomero 5,59.99,,6,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -440,7 +440,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-17,new-balance,9060,New Balance,9060,41.41,,15,https://sneakerpicks.nl/merken/new-balance/9060
 2026-10-17,nike,air-force-1,Nike,Air Force 1,78,,14,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-10-17,nike,air-jordan-1,Nike,Air Jordan 1,99.99,,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-10-17,nike,air-max,Nike,Air Max,79.99,,12,https://sneakerpicks.nl/merken/nike/air-max
+2026-10-17,nike,air-max,Nike,Air Max,77.95,,12,https://sneakerpicks.nl/merken/nike/air-max
 2026-10-17,nike,air-max-1,Nike,Air Max 1,79.95,,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-10-17,nike,air-max-270,Nike,Air Max 270,79.95,,6,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-10-17,nike,air-max-90,Nike,Air Max 90,129,,15,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -449,7 +449,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-17,nike,air-max-plus,Nike,Air Max Plus,65,,9,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-17,nike,cortez,Nike,Cortez,58,,7,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-17,nike,dunk-high,Nike,Dunk High,49.95,,8,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-17,nike,dunk-low,Nike,Dunk Low,79.99,,12,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-17,nike,dunk-low,Nike,Dunk Low,49.95,,12,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-10-17,nike,p-6000,Nike,P-6000,59.99,,14,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-17,nike,pegasus,Nike,Pegasus,97,,10,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-17,nike,vomero-5,Nike,Vomero 5,69.99,,6,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -487,7 +487,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-18,new-balance,9060,New Balance,9060,94,,15,https://sneakerpicks.nl/merken/new-balance/9060
 2026-10-18,nike,air-force-1,Nike,Air Force 1,78,,14,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-10-18,nike,air-jordan-1,Nike,Air Jordan 1,93.79,,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-10-18,nike,air-max,Nike,Air Max,79.99,,12,https://sneakerpicks.nl/merken/nike/air-max
+2026-10-18,nike,air-max,Nike,Air Max,77.95,,12,https://sneakerpicks.nl/merken/nike/air-max
 2026-10-18,nike,air-max-1,Nike,Air Max 1,79.95,,11,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-10-18,nike,air-max-270,Nike,Air Max 270,77,,6,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-10-18,nike,air-max-90,Nike,Air Max 90,129,,15,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -496,7 +496,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-18,nike,air-max-plus,Nike,Air Max Plus,65,,9,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-18,nike,cortez,Nike,Cortez,55,,7,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-18,nike,dunk-high,Nike,Dunk High,49.95,,8,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-18,nike,dunk-low,Nike,Dunk Low,79.99,,12,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-18,nike,dunk-low,Nike,Dunk Low,49.95,,12,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-10-18,nike,p-6000,Nike,P-6000,47,,15,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-18,nike,pegasus,Nike,Pegasus,97,,12,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-18,nike,vomero-5,Nike,Vomero 5,59.99,,6,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -531,7 +531,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-19,new-balance,9060,New Balance,9060,94,,15,https://sneakerpicks.nl/merken/new-balance/9060
 2026-10-19,nike,air-force-1,Nike,Air Force 1,78,,14,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-10-19,nike,air-jordan-1,Nike,Air Jordan 1,92,,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-10-19,nike,air-max,Nike,Air Max,79.99,,12,https://sneakerpicks.nl/merken/nike/air-max
+2026-10-19,nike,air-max,Nike,Air Max,77.95,,12,https://sneakerpicks.nl/merken/nike/air-max
 2026-10-19,nike,air-max-1,Nike,Air Max 1,79.95,,11,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-10-19,nike,air-max-270,Nike,Air Max 270,79.95,,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-10-19,nike,air-max-90,Nike,Air Max 90,129,,15,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -540,7 +540,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-19,nike,air-max-plus,Nike,Air Max Plus,59.99,,9,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-19,nike,cortez,Nike,Cortez,58,,7,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-19,nike,dunk-high,Nike,Dunk High,49.95,,8,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-19,nike,dunk-low,Nike,Dunk Low,79.99,,12,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-19,nike,dunk-low,Nike,Dunk Low,49.95,,12,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-10-19,nike,p-6000,Nike,P-6000,65,,15,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-19,nike,pegasus,Nike,Pegasus,97,,11,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-19,nike,vomero-5,Nike,Vomero 5,79.95,,7,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -575,7 +575,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-20,new-balance,9060,New Balance,9060,94,,15,https://sneakerpicks.nl/merken/new-balance/9060
 2026-10-20,nike,air-force-1,Nike,Air Force 1,78,,14,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-10-20,nike,air-jordan-1,Nike,Air Jordan 1,92,,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-10-20,nike,air-max,Nike,Air Max,79.99,,12,https://sneakerpicks.nl/merken/nike/air-max
+2026-10-20,nike,air-max,Nike,Air Max,77.95,,12,https://sneakerpicks.nl/merken/nike/air-max
 2026-10-20,nike,air-max-1,Nike,Air Max 1,79.95,,11,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-10-20,nike,air-max-270,Nike,Air Max 270,79.95,,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-10-20,nike,air-max-90,Nike,Air Max 90,129,,15,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -584,7 +584,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-20,nike,air-max-plus,Nike,Air Max Plus,65,,9,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-20,nike,cortez,Nike,Cortez,58,,8,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-20,nike,dunk-high,Nike,Dunk High,49.95,,8,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-20,nike,dunk-low,Nike,Dunk Low,79.99,,12,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-20,nike,dunk-low,Nike,Dunk Low,49.95,,12,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-10-20,nike,p-6000,Nike,P-6000,65,,15,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-20,nike,pegasus,Nike,Pegasus,96,,11,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-20,nike,vomero-5,Nike,Vomero 5,79.95,,7,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -610,7 +610,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-21,asics,gel-kayano,ASICS,GEL-Kayano,125,,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-10-21,asics,gel-nyc,ASICS,GEL-NYC,75.99,,20,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-10-21,asics,gel-quantum,ASICS,GEL-Quantum,71.98,,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-10-21,converse,chuck-70,Converse,Chuck 70,44.99,,8,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-10-21,converse,chuck-70,Converse,Chuck 70,42.99,,8,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-10-21,gabor,rollingsoft,Gabor,Rollingsoft,84.53,,2,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-10-21,new-balance,327,New Balance,327,79.99,,6,https://sneakerpicks.nl/merken/new-balance/327
 2026-10-21,new-balance,530,New Balance,530,59.99,,14,https://sneakerpicks.nl/merken/new-balance/530
@@ -619,7 +619,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-21,new-balance,9060,New Balance,9060,94,,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-10-21,nike,air-force-1,Nike,Air Force 1,77.99,,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-10-21,nike,air-jordan-1,Nike,Air Jordan 1,92,,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-10-21,nike,air-max,Nike,Air Max,79.99,,16,https://sneakerpicks.nl/merken/nike/air-max
+2026-10-21,nike,air-max,Nike,Air Max,77.95,,16,https://sneakerpicks.nl/merken/nike/air-max
 2026-10-21,nike,air-max-1,Nike,Air Max 1,79.95,,13,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-10-21,nike,air-max-270,Nike,Air Max 270,79.95,,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-10-21,nike,air-max-90,Nike,Air Max 90,129.5,,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -628,7 +628,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-21,nike,air-max-plus,Nike,Air Max Plus,65,,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-21,nike,cortez,Nike,Cortez,35.99,,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-21,nike,dunk-high,Nike,Dunk High,49.95,,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-21,nike,dunk-low,Nike,Dunk Low,79.99,,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-21,nike,dunk-low,Nike,Dunk Low,49.95,,16,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-10-21,nike,p-6000,Nike,P-6000,43.99,,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-21,nike,pegasus,Nike,Pegasus,98,,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-21,nike,vomero-5,Nike,Vomero 5,63.99,,12,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -654,7 +654,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-22,asics,gel-kayano,ASICS,GEL-Kayano,125,125,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-10-22,asics,gel-nyc,ASICS,GEL-NYC,75.99,84.98,20,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-10-22,asics,gel-quantum,ASICS,GEL-Quantum,71.98,71.98,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-10-22,converse,chuck-70,Converse,Chuck 70,43.99,45,8,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-10-22,converse,chuck-70,Converse,Chuck 70,42.99,45,8,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-10-22,gabor,rollingsoft,Gabor,Rollingsoft,84.53,,2,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-10-22,new-balance,327,New Balance,327,79.99,79.99,6,https://sneakerpicks.nl/merken/new-balance/327
 2026-10-22,new-balance,530,New Balance,530,59.99,53.99,14,https://sneakerpicks.nl/merken/new-balance/530
@@ -663,7 +663,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-22,new-balance,9060,New Balance,9060,99.99,94,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-10-22,nike,air-force-1,Nike,Air Force 1,77.99,78,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-10-22,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-10-22,nike,air-max,Nike,Air Max,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/air-max
+2026-10-22,nike,air-max,Nike,Air Max,77.95,77.95,16,https://sneakerpicks.nl/merken/nike/air-max
 2026-10-22,nike,air-max-1,Nike,Air Max 1,79.95,79.95,13,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-10-22,nike,air-max-270,Nike,Air Max 270,79.95,79.95,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-10-22,nike,air-max-90,Nike,Air Max 90,129.5,129,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -672,7 +672,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-22,nike,air-max-plus,Nike,Air Max Plus,65,65,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-22,nike,cortez,Nike,Cortez,35.99,55,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-22,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-22,nike,dunk-low,Nike,Dunk Low,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-22,nike,dunk-low,Nike,Dunk Low,49.95,49.95,16,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-10-22,nike,p-6000,Nike,P-6000,43.99,59.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-22,nike,pegasus,Nike,Pegasus,97,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-22,nike,vomero-5,Nike,Vomero 5,63.99,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -698,7 +698,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-23,asics,gel-kayano,ASICS,GEL-Kayano,125,125,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-10-23,asics,gel-nyc,ASICS,GEL-NYC,75.99,84.98,20,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-10-23,asics,gel-quantum,ASICS,GEL-Quantum,71.98,71.98,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-10-23,converse,chuck-70,Converse,Chuck 70,43.99,45,8,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-10-23,converse,chuck-70,Converse,Chuck 70,42.99,45,8,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-10-23,gabor,rollingsoft,Gabor,Rollingsoft,84.53,,2,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-10-23,new-balance,327,New Balance,327,79.99,79.99,5,https://sneakerpicks.nl/merken/new-balance/327
 2026-10-23,new-balance,530,New Balance,530,59.99,53.99,14,https://sneakerpicks.nl/merken/new-balance/530
@@ -707,7 +707,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-23,new-balance,9060,New Balance,9060,90,94,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-10-23,nike,air-force-1,Nike,Air Force 1,77.99,78,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-10-23,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-10-23,nike,air-max,Nike,Air Max,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/air-max
+2026-10-23,nike,air-max,Nike,Air Max,77.95,77.95,16,https://sneakerpicks.nl/merken/nike/air-max
 2026-10-23,nike,air-max-1,Nike,Air Max 1,74.99,79.95,14,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-10-23,nike,air-max-270,Nike,Air Max 270,79.95,79.95,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-10-23,nike,air-max-90,Nike,Air Max 90,129.5,129,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -716,7 +716,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-23,nike,air-max-plus,Nike,Air Max Plus,65,65,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-23,nike,cortez,Nike,Cortez,35.99,55,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-23,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-23,nike,dunk-low,Nike,Dunk Low,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-23,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-10-23,nike,p-6000,Nike,P-6000,43.99,53.5,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-23,nike,pegasus,Nike,Pegasus,96,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-23,nike,vomero-5,Nike,Vomero 5,63.99,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -742,7 +742,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-24,asics,gel-kayano,ASICS,GEL-Kayano,169,125,5,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-10-24,asics,gel-nyc,ASICS,GEL-NYC,75.99,84.98,19,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-10-24,asics,gel-quantum,ASICS,GEL-Quantum,152.99,71.98,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-10-24,converse,chuck-70,Converse,Chuck 70,43.99,45,7,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-10-24,converse,chuck-70,Converse,Chuck 70,42.99,45,7,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-10-24,gabor,rollingsoft,Gabor,Rollingsoft,84.53,84.53,2,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-10-24,new-balance,327,New Balance,327,79.99,79.99,5,https://sneakerpicks.nl/merken/new-balance/327
 2026-10-24,new-balance,530,New Balance,530,59.99,53.99,13,https://sneakerpicks.nl/merken/new-balance/530
@@ -751,7 +751,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-24,new-balance,9060,New Balance,9060,99.99,94,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-10-24,nike,air-force-1,Nike,Air Force 1,77.99,78,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-10-24,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-10-24,nike,air-max,Nike,Air Max,79.98,79.99,16,https://sneakerpicks.nl/merken/nike/air-max
+2026-10-24,nike,air-max,Nike,Air Max,77.95,77.95,16,https://sneakerpicks.nl/merken/nike/air-max
 2026-10-24,nike,air-max-1,Nike,Air Max 1,79.95,79.95,14,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-10-24,nike,air-max-270,Nike,Air Max 270,79.95,79.95,6,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-10-24,nike,air-max-90,Nike,Air Max 90,129.5,129,17,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -760,7 +760,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-24,nike,air-max-plus,Nike,Air Max Plus,90,65,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-24,nike,cortez,Nike,Cortez,35.99,55,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-24,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-24,nike,dunk-low,Nike,Dunk Low,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-24,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-10-24,nike,p-6000,Nike,P-6000,43.99,47,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-24,nike,pegasus,Nike,Pegasus,96,97,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-24,nike,vomero-5,Nike,Vomero 5,63.99,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -786,7 +786,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-25,asics,gel-kayano,ASICS,GEL-Kayano,125,125,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-10-25,asics,gel-nyc,ASICS,GEL-NYC,75.99,80.49,19,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-10-25,asics,gel-quantum,ASICS,GEL-Quantum,152.99,71.98,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-10-25,converse,chuck-70,Converse,Chuck 70,43.99,45,8,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-10-25,converse,chuck-70,Converse,Chuck 70,42.99,44,8,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-10-25,gabor,rollingsoft,Gabor,Rollingsoft,78.53,84.53,2,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-10-25,new-balance,327,New Balance,327,79.99,79.99,6,https://sneakerpicks.nl/merken/new-balance/327
 2026-10-25,new-balance,530,New Balance,530,59.99,56.99,12,https://sneakerpicks.nl/merken/new-balance/530
@@ -795,7 +795,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-25,new-balance,9060,New Balance,9060,99.99,94,17,https://sneakerpicks.nl/merken/new-balance/9060
 2026-10-25,nike,air-force-1,Nike,Air Force 1,77.99,78,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-10-25,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-10-25,nike,air-max,Nike,Air Max,79.98,79.99,16,https://sneakerpicks.nl/merken/nike/air-max
+2026-10-25,nike,air-max,Nike,Air Max,77.95,77.95,16,https://sneakerpicks.nl/merken/nike/air-max
 2026-10-25,nike,air-max-1,Nike,Air Max 1,79.95,79.95,14,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-10-25,nike,air-max-270,Nike,Air Max 270,79.95,79.95,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-10-25,nike,air-max-90,Nike,Air Max 90,129.5,129.25,17,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -804,7 +804,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-25,nike,air-max-plus,Nike,Air Max Plus,90,65,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-25,nike,cortez,Nike,Cortez,35.99,45.5,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-25,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-25,nike,dunk-low,Nike,Dunk Low,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-25,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-10-25,nike,p-6000,Nike,P-6000,43.99,45.5,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-25,nike,pegasus,Nike,Pegasus,98.95,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-25,nike,vomero-5,Nike,Vomero 5,63.99,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -830,7 +830,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-26,asics,gel-kayano,ASICS,GEL-Kayano,125,125,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-10-26,asics,gel-nyc,ASICS,GEL-NYC,75.99,75.99,19,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-10-26,asics,gel-quantum,ASICS,GEL-Quantum,152.99,71.98,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-10-26,converse,chuck-70,Converse,Chuck 70,43.99,44.99,7,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-10-26,converse,chuck-70,Converse,Chuck 70,42.99,42.99,7,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-10-26,gabor,rollingsoft,Gabor,Rollingsoft,78.53,84.53,2,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-10-26,new-balance,327,New Balance,327,79.99,79.99,5,https://sneakerpicks.nl/merken/new-balance/327
 2026-10-26,new-balance,530,New Balance,530,59.99,59.99,13,https://sneakerpicks.nl/merken/new-balance/530
@@ -839,7 +839,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-26,new-balance,9060,New Balance,9060,99.99,94,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-10-26,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-10-26,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-10-26,nike,air-max,Nike,Air Max,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/air-max
+2026-10-26,nike,air-max,Nike,Air Max,77.95,77.95,16,https://sneakerpicks.nl/merken/nike/air-max
 2026-10-26,nike,air-max-1,Nike,Air Max 1,79.95,79.95,14,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-10-26,nike,air-max-270,Nike,Air Max 270,79.95,79.95,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-10-26,nike,air-max-90,Nike,Air Max 90,129.5,129.5,17,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -848,7 +848,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-26,nike,air-max-plus,Nike,Air Max Plus,90,65,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-26,nike,cortez,Nike,Cortez,35.99,35.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-26,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-26,nike,dunk-low,Nike,Dunk Low,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-26,nike,dunk-low,Nike,Dunk Low,49.95,49.95,16,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-10-26,nike,p-6000,Nike,P-6000,43.99,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-26,nike,pegasus,Nike,Pegasus,96,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-26,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -874,7 +874,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-27,asics,gel-kayano,ASICS,GEL-Kayano,125,125,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-10-27,asics,gel-nyc,ASICS,GEL-NYC,74,75.99,18,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-10-27,asics,gel-quantum,ASICS,GEL-Quantum,152.99,71.98,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-10-27,converse,chuck-70,Converse,Chuck 70,44.99,44.99,8,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-10-27,converse,chuck-70,Converse,Chuck 70,42.99,42.99,8,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-10-27,gabor,rollingsoft,Gabor,Rollingsoft,84.53,84.53,2,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-10-27,new-balance,327,New Balance,327,79.99,79.99,5,https://sneakerpicks.nl/merken/new-balance/327
 2026-10-27,new-balance,530,New Balance,530,52.99,56.99,13,https://sneakerpicks.nl/merken/new-balance/530
@@ -883,7 +883,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-27,new-balance,9060,New Balance,9060,99.99,94,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-10-27,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-10-27,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-10-27,nike,air-max,Nike,Air Max,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/air-max
+2026-10-27,nike,air-max,Nike,Air Max,77.95,77.95,16,https://sneakerpicks.nl/merken/nike/air-max
 2026-10-27,nike,air-max-1,Nike,Air Max 1,79.95,79.95,14,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-10-27,nike,air-max-270,Nike,Air Max 270,79.95,79.95,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-10-27,nike,air-max-90,Nike,Air Max 90,129.5,129.5,17,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -892,7 +892,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-27,nike,air-max-plus,Nike,Air Max Plus,89.99,65,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-27,nike,cortez,Nike,Cortez,35.99,35.99,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-27,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-27,nike,dunk-low,Nike,Dunk Low,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-27,nike,dunk-low,Nike,Dunk Low,49.95,49.95,16,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-10-27,nike,p-6000,Nike,P-6000,43.99,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-27,nike,pegasus,Nike,Pegasus,96,96.5,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-27,nike,vomero-5,Nike,Vomero 5,63.99,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -918,7 +918,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-28,asics,gel-kayano,ASICS,GEL-Kayano,125,125,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-10-28,asics,gel-nyc,ASICS,GEL-NYC,74,75.99,19,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-10-28,asics,gel-quantum,ASICS,GEL-Quantum,152.99,71.98,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-10-28,converse,chuck-70,Converse,Chuck 70,44.99,44.99,7,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-10-28,converse,chuck-70,Converse,Chuck 70,42.99,42.99,7,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-10-28,gabor,rollingsoft,Gabor,Rollingsoft,84.53,84.53,3,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-10-28,new-balance,327,New Balance,327,79.99,79.99,6,https://sneakerpicks.nl/merken/new-balance/327
 2026-10-28,new-balance,530,New Balance,530,59.5,59.5,13,https://sneakerpicks.nl/merken/new-balance/530
@@ -927,7 +927,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-28,new-balance,9060,New Balance,9060,99.99,94,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-10-28,nike,air-force-1,Nike,Air Force 1,78,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-10-28,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-10-28,nike,air-max,Nike,Air Max,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/air-max
+2026-10-28,nike,air-max,Nike,Air Max,77.95,77.95,16,https://sneakerpicks.nl/merken/nike/air-max
 2026-10-28,nike,air-max-1,Nike,Air Max 1,79.95,79.95,13,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-10-28,nike,air-max-270,Nike,Air Max 270,79.95,79.95,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-10-28,nike,air-max-90,Nike,Air Max 90,129.5,129.5,17,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -936,7 +936,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-28,nike,air-max-plus,Nike,Air Max Plus,90,65,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-28,nike,cortez,Nike,Cortez,35.99,35.99,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-28,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-28,nike,dunk-low,Nike,Dunk Low,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-28,nike,dunk-low,Nike,Dunk Low,49.95,49.95,16,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-10-28,nike,p-6000,Nike,P-6000,43.99,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-28,nike,pegasus,Nike,Pegasus,96,96,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-28,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -962,7 +962,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-29,asics,gel-kayano,ASICS,GEL-Kayano,125,125,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-10-29,asics,gel-nyc,ASICS,GEL-NYC,75.99,75.99,18,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-10-29,asics,gel-quantum,ASICS,GEL-Quantum,152.99,71.98,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-10-29,converse,chuck-70,Converse,Chuck 70,44.99,44.99,8,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-10-29,converse,chuck-70,Converse,Chuck 70,42.99,42.99,8,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-10-29,gabor,rollingsoft,Gabor,Rollingsoft,114,84.53,3,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-10-29,new-balance,327,New Balance,327,81.52,79.99,6,https://sneakerpicks.nl/merken/new-balance/327
 2026-10-29,new-balance,530,New Balance,530,59.5,59.5,13,https://sneakerpicks.nl/merken/new-balance/530
@@ -971,7 +971,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-29,new-balance,9060,New Balance,9060,90,94,17,https://sneakerpicks.nl/merken/new-balance/9060
 2026-10-29,nike,air-force-1,Nike,Air Force 1,77.99,77.99,17,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-10-29,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,8,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-10-29,nike,air-max,Nike,Air Max,79.98,79.99,16,https://sneakerpicks.nl/merken/nike/air-max
+2026-10-29,nike,air-max,Nike,Air Max,77.95,77.95,16,https://sneakerpicks.nl/merken/nike/air-max
 2026-10-29,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-10-29,nike,air-max-270,Nike,Air Max 270,77,79.95,6,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-10-29,nike,air-max-90,Nike,Air Max 90,129.5,129.5,17,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -980,7 +980,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-29,nike,air-max-plus,Nike,Air Max Plus,90,65,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-29,nike,cortez,Nike,Cortez,35.99,35.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-29,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-29,nike,dunk-low,Nike,Dunk Low,79.99,79.99,15,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-29,nike,dunk-low,Nike,Dunk Low,49.95,49.95,15,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-10-29,nike,p-6000,Nike,P-6000,43.99,43.99,18,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-29,nike,pegasus,Nike,Pegasus,97,96.5,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-29,nike,vomero-5,Nike,Vomero 5,63.99,63.99,9,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1006,7 +1006,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-30,asics,gel-kayano,ASICS,GEL-Kayano,125,125,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-10-30,asics,gel-nyc,ASICS,GEL-NYC,75.99,75.99,18,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-10-30,asics,gel-quantum,ASICS,GEL-Quantum,152.99,71.98,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-10-30,converse,chuck-70,Converse,Chuck 70,44.99,44.99,8,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-10-30,converse,chuck-70,Converse,Chuck 70,42.99,42.99,8,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-10-30,gabor,rollingsoft,Gabor,Rollingsoft,86.34,84.53,3,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-10-30,new-balance,327,New Balance,327,79.99,79.99,6,https://sneakerpicks.nl/merken/new-balance/327
 2026-10-30,new-balance,530,New Balance,530,59.5,59.5,13,https://sneakerpicks.nl/merken/new-balance/530
@@ -1015,7 +1015,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-30,new-balance,9060,New Balance,9060,70,94,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-10-30,nike,air-force-1,Nike,Air Force 1,77.99,77.99,17,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-10-30,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,8,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-10-30,nike,air-max,Nike,Air Max,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/air-max
+2026-10-30,nike,air-max,Nike,Air Max,77.95,77.95,16,https://sneakerpicks.nl/merken/nike/air-max
 2026-10-30,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-10-30,nike,air-max-270,Nike,Air Max 270,79.95,79.95,6,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-10-30,nike,air-max-90,Nike,Air Max 90,129.5,129.5,17,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1024,7 +1024,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-30,nike,air-max-plus,Nike,Air Max Plus,65,65,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-30,nike,cortez,Nike,Cortez,35.99,35.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-30,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-30,nike,dunk-low,Nike,Dunk Low,79.99,79.99,15,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-30,nike,dunk-low,Nike,Dunk Low,49.95,49.95,15,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-10-30,nike,p-6000,Nike,P-6000,43.99,43.99,18,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-30,nike,pegasus,Nike,Pegasus,98.95,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-30,nike,vomero-5,Nike,Vomero 5,63.99,63.99,9,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1050,7 +1050,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-31,asics,gel-kayano,ASICS,GEL-Kayano,125,125,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-10-31,asics,gel-nyc,ASICS,GEL-NYC,75.99,75.99,17,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-10-31,asics,gel-quantum,ASICS,GEL-Quantum,152.99,112.49,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-10-31,converse,chuck-70,Converse,Chuck 70,44.99,44.99,8,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-10-31,converse,chuck-70,Converse,Chuck 70,44.99,42.99,8,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-10-31,gabor,rollingsoft,Gabor,Rollingsoft,86.34,84.53,3,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-10-31,new-balance,327,New Balance,327,79.99,79.99,6,https://sneakerpicks.nl/merken/new-balance/327
 2026-10-31,new-balance,530,New Balance,530,59.99,59.5,13,https://sneakerpicks.nl/merken/new-balance/530
@@ -1059,7 +1059,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-31,new-balance,9060,New Balance,9060,70,94,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-10-31,nike,air-force-1,Nike,Air Force 1,77.99,77.99,17,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-10-31,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,8,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-10-31,nike,air-max,Nike,Air Max,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/air-max
+2026-10-31,nike,air-max,Nike,Air Max,77.95,77.95,16,https://sneakerpicks.nl/merken/nike/air-max
 2026-10-31,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-10-31,nike,air-max-270,Nike,Air Max 270,79.95,79.95,5,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-10-31,nike,air-max-90,Nike,Air Max 90,129.5,129.5,17,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1068,7 +1068,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-10-31,nike,air-max-plus,Nike,Air Max Plus,90,65,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-10-31,nike,cortez,Nike,Cortez,35.99,35.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-10-31,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-10-31,nike,dunk-low,Nike,Dunk Low,79.99,79.99,15,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-10-31,nike,dunk-low,Nike,Dunk Low,49.95,49.95,15,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-10-31,nike,p-6000,Nike,P-6000,43.99,43.99,18,https://sneakerpicks.nl/merken/nike/p-6000
 2026-10-31,nike,pegasus,Nike,Pegasus,96,96.5,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-10-31,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1094,7 +1094,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-01,asics,gel-kayano,ASICS,GEL-Kayano,125,125,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-11-01,asics,gel-nyc,ASICS,GEL-NYC,75.99,75.99,18,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-11-01,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-11-01,converse,chuck-70,Converse,Chuck 70,44.99,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-11-01,converse,chuck-70,Converse,Chuck 70,44.99,42.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-11-01,gabor,rollingsoft,Gabor,Rollingsoft,86.34,84.53,3,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-11-01,new-balance,327,New Balance,327,76.35,79.99,7,https://sneakerpicks.nl/merken/new-balance/327
 2026-11-01,new-balance,530,New Balance,530,59.99,59.5,13,https://sneakerpicks.nl/merken/new-balance/530
@@ -1103,7 +1103,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-01,new-balance,9060,New Balance,9060,70,94,17,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-01,nike,air-force-1,Nike,Air Force 1,77.99,77.99,17,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-01,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-01,nike,air-max,Nike,Air Max,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-01,nike,air-max,Nike,Air Max,77.95,77.95,16,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-01,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-01,nike,air-max-270,Nike,Air Max 270,79.95,79.95,6,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-01,nike,air-max-90,Nike,Air Max 90,129.5,129.5,17,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1112,7 +1112,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-01,nike,air-max-plus,Nike,Air Max Plus,90,65,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-01,nike,cortez,Nike,Cortez,35.99,35.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-01,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-01,nike,dunk-low,Nike,Dunk Low,79.99,79.99,15,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-01,nike,dunk-low,Nike,Dunk Low,49.95,49.95,15,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-01,nike,p-6000,Nike,P-6000,43.99,43.99,17,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-01,nike,pegasus,Nike,Pegasus,96,96,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-01,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1138,7 +1138,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-02,asics,gel-kayano,ASICS,GEL-Kayano,125,125,7,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-11-02,asics,gel-nyc,ASICS,GEL-NYC,75.99,75.99,17,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-11-02,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-11-02,converse,chuck-70,Converse,Chuck 70,44.99,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-11-02,converse,chuck-70,Converse,Chuck 70,44.99,42.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-11-02,gabor,rollingsoft,Gabor,Rollingsoft,89.66,84.53,3,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-11-02,new-balance,327,New Balance,327,79.99,79.99,6,https://sneakerpicks.nl/merken/new-balance/327
 2026-11-02,new-balance,530,New Balance,530,59.99,59.75,12,https://sneakerpicks.nl/merken/new-balance/530
@@ -1147,7 +1147,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-02,new-balance,9060,New Balance,9060,99.99,94,17,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-02,nike,air-force-1,Nike,Air Force 1,77.99,77.99,17,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-02,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-02,nike,air-max,Nike,Air Max,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-02,nike,air-max,Nike,Air Max,77.95,77.95,16,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-02,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-02,nike,air-max-270,Nike,Air Max 270,79.95,79.95,5,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-02,nike,air-max-90,Nike,Air Max 90,129.5,129.5,17,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1156,7 +1156,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-02,nike,air-max-plus,Nike,Air Max Plus,89.99,77.5,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-02,nike,cortez,Nike,Cortez,35.99,35.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-02,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-02,nike,dunk-low,Nike,Dunk Low,79.99,79.99,15,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-02,nike,dunk-low,Nike,Dunk Low,49.95,49.95,15,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-02,nike,p-6000,Nike,P-6000,43.99,43.99,17,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-02,nike,pegasus,Nike,Pegasus,96,96,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-02,nike,vomero-5,Nike,Vomero 5,63.99,63.99,9,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1182,7 +1182,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-03,asics,gel-kayano,ASICS,GEL-Kayano,125,125,7,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-11-03,asics,gel-nyc,ASICS,GEL-NYC,95,75.99,18,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-11-03,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-11-03,converse,chuck-70,Converse,Chuck 70,44.99,44.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-11-03,converse,chuck-70,Converse,Chuck 70,44.99,42.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-11-03,gabor,rollingsoft,Gabor,Rollingsoft,93.78,84.53,3,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-11-03,new-balance,327,New Balance,327,79.99,79.99,6,https://sneakerpicks.nl/merken/new-balance/327
 2026-11-03,new-balance,530,New Balance,530,50,59.5,14,https://sneakerpicks.nl/merken/new-balance/530
@@ -1191,7 +1191,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-03,new-balance,9060,New Balance,9060,99.99,94,20,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-03,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-03,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-03,nike,air-max,Nike,Air Max,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-03,nike,air-max,Nike,Air Max,77.95,77.95,16,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-03,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-03,nike,air-max-270,Nike,Air Max 270,79.95,79.95,6,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-03,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1200,7 +1200,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-03,nike,air-max-plus,Nike,Air Max Plus,84.99,84.99,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-03,nike,cortez,Nike,Cortez,35.99,35.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-03,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-03,nike,dunk-low,Nike,Dunk Low,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-03,nike,dunk-low,Nike,Dunk Low,49.95,49.95,16,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-03,nike,p-6000,Nike,P-6000,43.99,43.99,18,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-03,nike,pegasus,Nike,Pegasus,96,96,13,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-03,nike,vomero-5,Nike,Vomero 5,63.99,63.99,9,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1224,7 +1224,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-04,asics,gel-kayano,ASICS,GEL-Kayano,125,125,7,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-11-04,asics,gel-nyc,ASICS,GEL-NYC,75,75.99,19,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-11-04,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-11-04,converse,chuck-70,Converse,Chuck 70,44.99,44.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-11-04,converse,chuck-70,Converse,Chuck 70,44.99,43.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-11-04,gabor,rollingsoft,Gabor,Rollingsoft,93.78,84.53,3,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-11-04,new-balance,327,New Balance,327,79.99,79.99,6,https://sneakerpicks.nl/merken/new-balance/327
 2026-11-04,new-balance,530,New Balance,530,50,59.5,15,https://sneakerpicks.nl/merken/new-balance/530
@@ -1233,7 +1233,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-04,new-balance,9060,New Balance,9060,99.99,94,21,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-04,nike,air-force-1,Nike,Air Force 1,77.99,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-04,nike,air-jordan-1,Nike,Air Jordan 1,92,93.79,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-04,nike,air-max,Nike,Air Max,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-04,nike,air-max,Nike,Air Max,77.95,77.95,17,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-04,nike,air-max-1,Nike,Air Max 1,79.95,79.95,13,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-04,nike,air-max-270,Nike,Air Max 270,79.95,79.95,6,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-04,nike,air-max-90,Nike,Air Max 90,129.5,129.5,20,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1242,7 +1242,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-04,nike,air-max-plus,Nike,Air Max Plus,90.95,87.49,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-04,nike,cortez,Nike,Cortez,35.99,35.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-04,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-04,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-04,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-04,nike,p-6000,Nike,P-6000,43.99,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-04,nike,pegasus,Nike,Pegasus,97,96,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-04,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1275,7 +1275,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-05,new-balance,9060,New Balance,9060,90,94,20,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-05,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-05,nike,air-jordan-1,Nike,Air Jordan 1,92,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-05,nike,air-max,Nike,Air Max,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-05,nike,air-max,Nike,Air Max,77.95,77.95,17,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-05,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-05,nike,air-max-270,Nike,Air Max 270,79.95,79.95,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-05,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1284,7 +1284,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-05,nike,air-max-plus,Nike,Air Max Plus,98,89.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-05,nike,cortez,Nike,Cortez,35.99,35.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-05,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-05,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-05,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-05,nike,p-6000,Nike,P-6000,43.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-05,nike,pegasus,Nike,Pegasus,98.95,96,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-05,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1317,7 +1317,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-06,new-balance,9060,New Balance,9060,60,94,19,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-06,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-06,nike,air-jordan-1,Nike,Air Jordan 1,92,93.79,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-06,nike,air-max,Nike,Air Max,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-06,nike,air-max,Nike,Air Max,77.95,77.95,17,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-06,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-06,nike,air-max-270,Nike,Air Max 270,79.95,79.95,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-06,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1326,7 +1326,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-06,nike,air-max-plus,Nike,Air Max Plus,90,89.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-06,nike,cortez,Nike,Cortez,35.99,35.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-06,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-06,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-06,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-06,nike,p-6000,Nike,P-6000,40,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-06,nike,pegasus,Nike,Pegasus,99.95,96.5,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-06,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1359,7 +1359,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-07,new-balance,9060,New Balance,9060,60,94,20,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-07,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-07,nike,air-jordan-1,Nike,Air Jordan 1,92,93.79,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-07,nike,air-max,Nike,Air Max,80,79.99,17,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-07,nike,air-max,Nike,Air Max,77.95,77.95,17,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-07,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-07,nike,air-max-270,Nike,Air Max 270,79.95,79.95,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-07,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1368,7 +1368,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-07,nike,air-max-plus,Nike,Air Max Plus,84.95,89.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-07,nike,cortez,Nike,Cortez,41.99,35.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-07,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-07,nike,dunk-low,Nike,Dunk Low,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-07,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-07,nike,p-6000,Nike,P-6000,40,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-07,nike,pegasus,Nike,Pegasus,99.95,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-07,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1401,7 +1401,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-08,new-balance,9060,New Balance,9060,60,94,20,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-08,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-08,nike,air-jordan-1,Nike,Air Jordan 1,92,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-08,nike,air-max,Nike,Air Max,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-08,nike,air-max,Nike,Air Max,77.95,77.95,17,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-08,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-08,nike,air-max-270,Nike,Air Max 270,79.95,79.95,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-08,nike,air-max-90,Nike,Air Max 90,129.5,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1410,7 +1410,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-08,nike,air-max-plus,Nike,Air Max Plus,84.95,87.49,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-08,nike,cortez,Nike,Cortez,41.99,35.99,10,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-08,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-08,nike,dunk-low,Nike,Dunk Low,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-08,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-08,nike,p-6000,Nike,P-6000,40,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-08,nike,pegasus,Nike,Pegasus,99.95,97,13,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-08,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1443,7 +1443,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-09,new-balance,9060,New Balance,9060,60,94,20,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-09,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-09,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-09,nike,air-max,Nike,Air Max,80,79.99,17,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-09,nike,air-max,Nike,Air Max,77.95,77.95,17,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-09,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-09,nike,air-max-270,Nike,Air Max 270,79.95,79.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-09,nike,air-max-90,Nike,Air Max 90,129.5,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1452,7 +1452,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-09,nike,air-max-plus,Nike,Air Max Plus,84.95,84.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-09,nike,cortez,Nike,Cortez,41.99,35.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-09,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-09,nike,dunk-low,Nike,Dunk Low,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-09,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-09,nike,p-6000,Nike,P-6000,59.95,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-09,nike,pegasus,Nike,Pegasus,99.95,97,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-09,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1485,7 +1485,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-10,new-balance,9060,New Balance,9060,99.99,94,20,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-10,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-10,nike,air-jordan-1,Nike,Air Jordan 1,92,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-10,nike,air-max,Nike,Air Max,80,79.99,17,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-10,nike,air-max,Nike,Air Max,77.95,77.95,17,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-10,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-10,nike,air-max-270,Nike,Air Max 270,79.95,79.95,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-10,nike,air-max-90,Nike,Air Max 90,129.5,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1494,7 +1494,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-10,nike,air-max-plus,Nike,Air Max Plus,84.95,84.97,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-10,nike,cortez,Nike,Cortez,41.99,35.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-10,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-10,nike,dunk-low,Nike,Dunk Low,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-10,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-10,nike,p-6000,Nike,P-6000,56,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-10,nike,pegasus,Nike,Pegasus,98,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-10,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1527,7 +1527,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-11,new-balance,9060,New Balance,9060,80,94,20,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-11,nike,air-force-1,Nike,Air Force 1,78,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-11,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-11,nike,air-max,Nike,Air Max,80,79.99,18,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-11,nike,air-max,Nike,Air Max,77.95,77.95,18,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-11,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-11,nike,air-max-270,Nike,Air Max 270,79.95,79.95,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-11,nike,air-max-90,Nike,Air Max 90,129.5,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1536,7 +1536,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-11,nike,air-max-plus,Nike,Air Max Plus,84.95,84.95,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-11,nike,cortez,Nike,Cortez,41.99,35.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-11,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-11,nike,dunk-low,Nike,Dunk Low,79.99,79.99,16,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-11,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-11,nike,p-6000,Nike,P-6000,56,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-11,nike,pegasus,Nike,Pegasus,97,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-11,nike,vomero-5,Nike,Vomero 5,60,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1568,7 +1568,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-12,new-balance,9060,New Balance,9060,80,92,19,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-12,nike,air-force-1,Nike,Air Force 1,78,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-12,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-12,nike,air-max,Nike,Air Max,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-12,nike,air-max,Nike,Air Max,77.95,77.95,17,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-12,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-12,nike,air-max-270,Nike,Air Max 270,79.95,79.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-12,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1577,7 +1577,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-12,nike,air-max-plus,Nike,Air Max Plus,89.99,84.97,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-12,nike,cortez,Nike,Cortez,41.99,35.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-12,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-12,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-12,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-12,nike,p-6000,Nike,P-6000,50,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-12,nike,pegasus,Nike,Pegasus,97,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-12,nike,vomero-5,Nike,Vomero 5,60,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1609,7 +1609,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-13,new-balance,9060,New Balance,9060,80,90,19,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-13,nike,air-force-1,Nike,Air Force 1,78,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-13,nike,air-jordan-1,Nike,Air Jordan 1,92,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-13,nike,air-max,Nike,Air Max,79.95,79.99,19,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-13,nike,air-max,Nike,Air Max,77.95,77.95,19,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-13,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-13,nike,air-max-270,Nike,Air Max 270,79.95,79.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-13,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1618,7 +1618,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-13,nike,air-max-plus,Nike,Air Max Plus,89.99,84.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-13,nike,cortez,Nike,Cortez,41.99,35.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-13,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-13,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-13,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-13,nike,p-6000,Nike,P-6000,50,43.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-13,nike,pegasus,Nike,Pegasus,99.95,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-13,nike,vomero-5,Nike,Vomero 5,60,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1651,7 +1651,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-14,new-balance,9060,New Balance,9060,99.99,92,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-14,nike,air-force-1,Nike,Air Force 1,78,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-14,nike,air-jordan-1,Nike,Air Jordan 1,92,93.79,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-14,nike,air-max,Nike,Air Max,79.95,79.99,19,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-14,nike,air-max,Nike,Air Max,77.95,77.95,19,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-14,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-14,nike,air-max-270,Nike,Air Max 270,79.95,79.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-14,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1660,7 +1660,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-14,nike,air-max-plus,Nike,Air Max Plus,90,87.49,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-14,nike,cortez,Nike,Cortez,41.99,35.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-14,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-14,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-14,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-14,nike,p-6000,Nike,P-6000,61.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-14,nike,pegasus,Nike,Pegasus,99.95,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-14,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1693,7 +1693,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-15,new-balance,9060,New Balance,9060,99.99,94,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-15,nike,air-force-1,Nike,Air Force 1,78,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-15,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-15,nike,air-max,Nike,Air Max,79.95,79.99,19,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-15,nike,air-max,Nike,Air Max,77.95,77.95,19,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-15,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-15,nike,air-max-270,Nike,Air Max 270,79.95,79.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-15,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1702,7 +1702,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-15,nike,air-max-plus,Nike,Air Max Plus,90,89.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-15,nike,cortez,Nike,Cortez,41.99,35.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-15,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-15,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-15,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-15,nike,p-6000,Nike,P-6000,61.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-15,nike,pegasus,Nike,Pegasus,99.95,97,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-15,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1735,7 +1735,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-16,new-balance,9060,New Balance,9060,100,94,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-16,nike,air-force-1,Nike,Air Force 1,78,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-16,nike,air-jordan-1,Nike,Air Jordan 1,92,93.79,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-16,nike,air-max,Nike,Air Max,79.95,79.99,19,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-16,nike,air-max,Nike,Air Max,77.95,77.95,19,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-16,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-16,nike,air-max-270,Nike,Air Max 270,74.95,79.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-16,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1744,7 +1744,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-16,nike,air-max-plus,Nike,Air Max Plus,90,89.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-16,nike,cortez,Nike,Cortez,41.99,35.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-16,nike,dunk-high,Nike,Dunk High,47.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-16,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-16,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-16,nike,p-6000,Nike,P-6000,61.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-16,nike,pegasus,Nike,Pegasus,99.95,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-16,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1777,7 +1777,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-17,new-balance,9060,New Balance,9060,114.95,94,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-17,nike,air-force-1,Nike,Air Force 1,78,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-17,nike,air-jordan-1,Nike,Air Jordan 1,92,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-17,nike,air-max,Nike,Air Max,79.95,79.99,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-17,nike,air-max,Nike,Air Max,77.95,77.95,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-17,nike,air-max-1,Nike,Air Max 1,99.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-17,nike,air-max-270,Nike,Air Max 270,74.95,79.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-17,nike,air-max-90,Nike,Air Max 90,129.5,129.5,20,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1786,7 +1786,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-17,nike,air-max-plus,Nike,Air Max Plus,90,89.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-17,nike,cortez,Nike,Cortez,41.99,35.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-17,nike,dunk-high,Nike,Dunk High,47.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-17,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-17,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-17,nike,p-6000,Nike,P-6000,60,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-17,nike,pegasus,Nike,Pegasus,97,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-17,nike,vomero-5,Nike,Vomero 5,59.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1819,7 +1819,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-18,new-balance,9060,New Balance,9060,100,97,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-18,nike,air-force-1,Nike,Air Force 1,78,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-18,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-18,nike,air-max,Nike,Air Max,79.95,79.99,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-18,nike,air-max,Nike,Air Max,77.66,77.95,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-18,nike,air-max-1,Nike,Air Max 1,99.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-18,nike,air-max-270,Nike,Air Max 270,74.95,79.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-18,nike,air-max-90,Nike,Air Max 90,129.5,129.5,20,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1828,7 +1828,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-18,nike,air-max-plus,Nike,Air Max Plus,90,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-18,nike,cortez,Nike,Cortez,41.99,35.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-18,nike,dunk-high,Nike,Dunk High,47.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-18,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-18,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-18,nike,p-6000,Nike,P-6000,55.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-18,nike,pegasus,Nike,Pegasus,97,97,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-18,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1861,7 +1861,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-19,new-balance,9060,New Balance,9060,100,99.99,17,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-19,nike,air-force-1,Nike,Air Force 1,78,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-19,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-19,nike,air-max,Nike,Air Max,79.95,79.99,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-19,nike,air-max,Nike,Air Max,77.66,77.95,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-19,nike,air-max-1,Nike,Air Max 1,99.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-19,nike,air-max-270,Nike,Air Max 270,74.95,79.95,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-19,nike,air-max-90,Nike,Air Max 90,129.5,129.5,20,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1870,7 +1870,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-19,nike,air-max-plus,Nike,Air Max Plus,90,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-19,nike,cortez,Nike,Cortez,41.99,35.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-19,nike,dunk-high,Nike,Dunk High,47.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-19,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-19,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-19,nike,p-6000,Nike,P-6000,55.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-19,nike,pegasus,Nike,Pegasus,99,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-19,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1894,7 +1894,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-20,asics,gel-kayano,ASICS,GEL-Kayano,105,125,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-11-20,asics,gel-nyc,ASICS,GEL-NYC,68.24,75.99,19,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-11-20,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-11-20,converse,chuck-70,Converse,Chuck 70,44.99,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-11-20,converse,chuck-70,Converse,Chuck 70,42.99,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-11-20,gabor,rollingsoft,Gabor,Rollingsoft,91.37,93.78,3,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-11-20,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-11-20,new-balance,530,New Balance,530,53.99,59.75,15,https://sneakerpicks.nl/merken/new-balance/530
@@ -1903,7 +1903,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-20,new-balance,9060,New Balance,9060,90,99.99,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-20,nike,air-force-1,Nike,Air Force 1,77.99,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-20,nike,air-jordan-1,Nike,Air Jordan 1,93.79,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-20,nike,air-max,Nike,Air Max,79.9,79.99,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-20,nike,air-max,Nike,Air Max,77.95,77.95,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-20,nike,air-max-1,Nike,Air Max 1,94.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-20,nike,air-max-270,Nike,Air Max 270,74.95,79.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-20,nike,air-max-90,Nike,Air Max 90,129.5,129.5,20,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1912,7 +1912,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-20,nike,air-max-plus,Nike,Air Max Plus,90,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-20,nike,cortez,Nike,Cortez,41.99,35.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-20,nike,dunk-high,Nike,Dunk High,47.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-20,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-20,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-20,nike,p-6000,Nike,P-6000,55.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-20,nike,pegasus,Nike,Pegasus,97.49,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-20,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1936,7 +1936,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-21,asics,gel-kayano,ASICS,GEL-Kayano,105,125,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-11-21,asics,gel-nyc,ASICS,GEL-NYC,68.24,75.5,19,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-11-21,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-11-21,converse,chuck-70,Converse,Chuck 70,45,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-11-21,converse,chuck-70,Converse,Chuck 70,42.99,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-11-21,gabor,rollingsoft,Gabor,Rollingsoft,88.66,93.78,3,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-11-21,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-11-21,new-balance,530,New Balance,530,59.99,59.75,15,https://sneakerpicks.nl/merken/new-balance/530
@@ -1945,7 +1945,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-21,new-balance,9060,New Balance,9060,90,95,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-21,nike,air-force-1,Nike,Air Force 1,77.99,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-21,nike,air-jordan-1,Nike,Air Jordan 1,94.27,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-21,nike,air-max,Nike,Air Max,79.9,79.99,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-21,nike,air-max,Nike,Air Max,77.95,77.95,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-21,nike,air-max-1,Nike,Air Max 1,94.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-21,nike,air-max-270,Nike,Air Max 270,74.95,79.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-21,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1954,7 +1954,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-21,nike,air-max-plus,Nike,Air Max Plus,90,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-21,nike,cortez,Nike,Cortez,41.99,38.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-21,nike,dunk-high,Nike,Dunk High,47.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-21,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-21,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-21,nike,p-6000,Nike,P-6000,55.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-21,nike,pegasus,Nike,Pegasus,97.49,97.25,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-21,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -1978,7 +1978,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-22,asics,gel-kayano,ASICS,GEL-Kayano,111,125,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-11-22,asics,gel-nyc,ASICS,GEL-NYC,68.24,75,19,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-11-22,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-11-22,converse,chuck-70,Converse,Chuck 70,45,44.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-11-22,converse,chuck-70,Converse,Chuck 70,42.99,44.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-11-22,gabor,rollingsoft,Gabor,Rollingsoft,88.66,93.78,3,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-11-22,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-11-22,new-balance,530,New Balance,530,47.96,59.5,15,https://sneakerpicks.nl/merken/new-balance/530
@@ -1987,7 +1987,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-22,new-balance,9060,New Balance,9060,90,95,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-22,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-22,nike,air-jordan-1,Nike,Air Jordan 1,94.27,93.79,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-22,nike,air-max,Nike,Air Max,79.9,79.99,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-22,nike,air-max,Nike,Air Max,77.95,77.95,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-22,nike,air-max-1,Nike,Air Max 1,94.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-22,nike,air-max-270,Nike,Air Max 270,74.95,79.95,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-22,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -1996,7 +1996,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-22,nike,air-max-plus,Nike,Air Max Plus,90,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-22,nike,cortez,Nike,Cortez,41.99,41.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-22,nike,dunk-high,Nike,Dunk High,47.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-22,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-22,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-22,nike,p-6000,Nike,P-6000,55.99,43.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-22,nike,pegasus,Nike,Pegasus,96,97.25,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-22,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2020,7 +2020,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-23,asics,gel-kayano,ASICS,GEL-Kayano,111,125,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-11-23,asics,gel-nyc,ASICS,GEL-NYC,68.24,75,20,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-11-23,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-11-23,converse,chuck-70,Converse,Chuck 70,45,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-11-23,converse,chuck-70,Converse,Chuck 70,42.99,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-11-23,gabor,rollingsoft,Gabor,Rollingsoft,83.18,93.78,3,https://sneakerpicks.nl/merken/gabor/rollingsoft
 2026-11-23,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-11-23,new-balance,530,New Balance,530,47.96,59.5,14,https://sneakerpicks.nl/merken/new-balance/530
@@ -2029,7 +2029,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-23,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-23,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-23,nike,air-jordan-1,Nike,Air Jordan 1,94.27,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-23,nike,air-max,Nike,Air Max,79.9,79.99,19,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-23,nike,air-max,Nike,Air Max,77.95,77.95,19,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-23,nike,air-max-1,Nike,Air Max 1,99.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-23,nike,air-max-270,Nike,Air Max 270,74.95,79.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-23,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2038,7 +2038,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-23,nike,air-max-plus,Nike,Air Max Plus,90,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-23,nike,cortez,Nike,Cortez,41.99,41.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-23,nike,dunk-high,Nike,Dunk High,47.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-23,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-23,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-23,nike,p-6000,Nike,P-6000,55.99,47,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-23,nike,pegasus,Nike,Pegasus,96,97.25,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-23,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2062,7 +2062,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-24,asics,gel-kayano,ASICS,GEL-Kayano,111,125,7,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-11-24,asics,gel-nyc,ASICS,GEL-NYC,68.24,75,19,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-11-24,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-11-24,converse,chuck-70,Converse,Chuck 70,45,44.99,8,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-11-24,converse,chuck-70,Converse,Chuck 70,42.99,44.99,8,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-11-24,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-11-24,new-balance,530,New Balance,530,47.96,59.5,14,https://sneakerpicks.nl/merken/new-balance/530
 2026-11-24,new-balance,574,New Balance,574,59.5,59.5,13,https://sneakerpicks.nl/merken/new-balance/574
@@ -2070,7 +2070,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-24,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-24,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-24,nike,air-jordan-1,Nike,Air Jordan 1,94.27,93.79,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-24,nike,air-max,Nike,Air Max,79.9,79.99,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-24,nike,air-max,Nike,Air Max,77.95,77.95,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-24,nike,air-max-1,Nike,Air Max 1,99.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-24,nike,air-max-270,Nike,Air Max 270,74.95,79.95,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-24,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2079,7 +2079,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-24,nike,air-max-plus,Nike,Air Max Plus,90,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-24,nike,cortez,Nike,Cortez,41.99,41.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-24,nike,dunk-high,Nike,Dunk High,47.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-24,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-24,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-24,nike,p-6000,Nike,P-6000,53.95,50,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-24,nike,pegasus,Nike,Pegasus,96,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-24,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2103,7 +2103,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-25,asics,gel-kayano,ASICS,GEL-Kayano,120,125,7,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-11-25,asics,gel-nyc,ASICS,GEL-NYC,68.24,75,20,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-11-25,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-11-25,converse,chuck-70,Converse,Chuck 70,45,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-11-25,converse,chuck-70,Converse,Chuck 70,42.99,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-11-25,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-11-25,new-balance,530,New Balance,530,47.96,56.75,14,https://sneakerpicks.nl/merken/new-balance/530
 2026-11-25,new-balance,574,New Balance,574,60.05,59.5,13,https://sneakerpicks.nl/merken/new-balance/574
@@ -2111,7 +2111,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-25,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-25,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-25,nike,air-jordan-1,Nike,Air Jordan 1,94.27,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-25,nike,air-max,Nike,Air Max,79.9,79.99,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-25,nike,air-max,Nike,Air Max,77.95,77.95,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-25,nike,air-max-1,Nike,Air Max 1,99.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-25,nike,air-max-270,Nike,Air Max 270,74.95,79.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-25,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2120,7 +2120,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-25,nike,air-max-plus,Nike,Air Max Plus,90,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-25,nike,cortez,Nike,Cortez,41.99,41.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-25,nike,dunk-high,Nike,Dunk High,47.95,49.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-25,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-25,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-25,nike,p-6000,Nike,P-6000,50,50,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-25,nike,pegasus,Nike,Pegasus,96,97,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-25,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2144,7 +2144,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-26,asics,gel-kayano,ASICS,GEL-Kayano,120,125,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-11-26,asics,gel-nyc,ASICS,GEL-NYC,68.24,75,21,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-11-26,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-11-26,converse,chuck-70,Converse,Chuck 70,45,44.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-11-26,converse,chuck-70,Converse,Chuck 70,42.99,44.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-11-26,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-11-26,new-balance,530,New Balance,530,47.96,56.75,14,https://sneakerpicks.nl/merken/new-balance/530
 2026-11-26,new-balance,574,New Balance,574,60.05,59.5,13,https://sneakerpicks.nl/merken/new-balance/574
@@ -2152,7 +2152,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-26,new-balance,9060,New Balance,9060,90,90,17,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-26,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-26,nike,air-jordan-1,Nike,Air Jordan 1,94.27,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-26,nike,air-max,Nike,Air Max,79.9,79.99,21,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-26,nike,air-max,Nike,Air Max,77.95,77.95,21,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-26,nike,air-max-1,Nike,Air Max 1,99.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-26,nike,air-max-270,Nike,Air Max 270,74.95,79.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-26,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2161,7 +2161,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-26,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-26,nike,cortez,Nike,Cortez,41.99,41.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-26,nike,dunk-high,Nike,Dunk High,47.95,49.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-26,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-26,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-26,nike,p-6000,Nike,P-6000,50,50,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-26,nike,pegasus,Nike,Pegasus,97.49,97.25,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-26,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2185,7 +2185,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-27,asics,gel-kayano,ASICS,GEL-Kayano,120,122.5,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-11-27,asics,gel-nyc,ASICS,GEL-NYC,62.99,75,20,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-11-27,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-11-27,converse,chuck-70,Converse,Chuck 70,43.19,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-11-27,converse,chuck-70,Converse,Chuck 70,42.99,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-11-27,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-11-27,new-balance,530,New Balance,530,47.96,53.99,13,https://sneakerpicks.nl/merken/new-balance/530
 2026-11-27,new-balance,574,New Balance,574,60.06,59.5,12,https://sneakerpicks.nl/merken/new-balance/574
@@ -2193,7 +2193,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-27,new-balance,9060,New Balance,9060,90,90,17,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-27,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-27,nike,air-jordan-1,Nike,Air Jordan 1,94.27,93.79,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-27,nike,air-max,Nike,Air Max,79.9,79.97,21,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-27,nike,air-max,Nike,Air Max,77.95,77.95,21,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-27,nike,air-max-1,Nike,Air Max 1,99.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-27,nike,air-max-270,Nike,Air Max 270,74.95,79.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-27,nike,air-max-90,Nike,Air Max 90,129,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2202,7 +2202,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-27,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-27,nike,cortez,Nike,Cortez,40.19,41.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-27,nike,dunk-high,Nike,Dunk High,47.95,49.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-27,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-27,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-27,nike,p-6000,Nike,P-6000,55.99,51.98,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-27,nike,pegasus,Nike,Pegasus,97,97.25,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-27,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2226,7 +2226,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-28,asics,gel-kayano,ASICS,GEL-Kayano,120,120,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-11-28,asics,gel-nyc,ASICS,GEL-NYC,62.99,75,21,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-11-28,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-11-28,converse,chuck-70,Converse,Chuck 70,43.19,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-11-28,converse,chuck-70,Converse,Chuck 70,42.99,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-11-28,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-11-28,new-balance,530,New Balance,530,47.96,52,14,https://sneakerpicks.nl/merken/new-balance/530
 2026-11-28,new-balance,574,New Balance,574,60.24,59.5,12,https://sneakerpicks.nl/merken/new-balance/574
@@ -2234,7 +2234,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-28,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-28,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-28,nike,air-jordan-1,Nike,Air Jordan 1,94.27,93.79,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-28,nike,air-max,Nike,Air Max,79.95,79.95,21,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-28,nike,air-max,Nike,Air Max,77.95,77.95,21,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-28,nike,air-max-1,Nike,Air Max 1,99.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-28,nike,air-max-270,Nike,Air Max 270,74.95,79.95,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-28,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2243,7 +2243,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-28,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-28,nike,cortez,Nike,Cortez,40.19,41.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-28,nike,dunk-high,Nike,Dunk High,47.95,49.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-28,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-28,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-28,nike,p-6000,Nike,P-6000,59.99,54.97,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-28,nike,pegasus,Nike,Pegasus,97,97.25,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-28,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2267,7 +2267,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-29,asics,gel-kayano,ASICS,GEL-Kayano,120,120,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-11-29,asics,gel-nyc,ASICS,GEL-NYC,62.99,75,20,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-11-29,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-11-29,converse,chuck-70,Converse,Chuck 70,43.19,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-11-29,converse,chuck-70,Converse,Chuck 70,42.99,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-11-29,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-11-29,new-balance,530,New Balance,530,47.96,50,15,https://sneakerpicks.nl/merken/new-balance/530
 2026-11-29,new-balance,574,New Balance,574,40.49,59.5,13,https://sneakerpicks.nl/merken/new-balance/574
@@ -2275,7 +2275,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-29,new-balance,9060,New Balance,9060,90,90,17,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-29,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-29,nike,air-jordan-1,Nike,Air Jordan 1,94.27,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-29,nike,air-max,Nike,Air Max,79.95,79.95,21,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-29,nike,air-max,Nike,Air Max,77.99,77.95,21,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-29,nike,air-max-1,Nike,Air Max 1,99.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-29,nike,air-max-270,Nike,Air Max 270,74.95,79.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-29,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2284,7 +2284,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-29,nike,air-max-plus,Nike,Air Max Plus,89.95,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-29,nike,cortez,Nike,Cortez,41.99,41.99,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-29,nike,dunk-high,Nike,Dunk High,47.95,49.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-29,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-29,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-29,nike,p-6000,Nike,P-6000,55.99,55.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-29,nike,pegasus,Nike,Pegasus,98,97.25,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-29,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2308,7 +2308,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-30,asics,gel-kayano,ASICS,GEL-Kayano,120,120,7,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-11-30,asics,gel-nyc,ASICS,GEL-NYC,62.99,75,21,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-11-30,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-11-30,converse,chuck-70,Converse,Chuck 70,43.19,44.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-11-30,converse,chuck-70,Converse,Chuck 70,42.99,44.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-11-30,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-11-30,new-balance,530,New Balance,530,53.99,50,14,https://sneakerpicks.nl/merken/new-balance/530
 2026-11-30,new-balance,574,New Balance,574,60.24,59.5,12,https://sneakerpicks.nl/merken/new-balance/574
@@ -2316,7 +2316,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-30,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-11-30,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-11-30,nike,air-jordan-1,Nike,Air Jordan 1,94.27,93.79,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-11-30,nike,air-max,Nike,Air Max,79.95,79.95,21,https://sneakerpicks.nl/merken/nike/air-max
+2026-11-30,nike,air-max,Nike,Air Max,77.99,77.95,21,https://sneakerpicks.nl/merken/nike/air-max
 2026-11-30,nike,air-max-1,Nike,Air Max 1,93.51,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-11-30,nike,air-max-270,Nike,Air Max 270,74.95,77.45,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-11-30,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2325,7 +2325,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-11-30,nike,air-max-plus,Nike,Air Max Plus,89.99,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-11-30,nike,cortez,Nike,Cortez,40.19,41.99,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-11-30,nike,dunk-high,Nike,Dunk High,47.95,48.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-11-30,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-11-30,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-11-30,nike,p-6000,Nike,P-6000,55.99,55.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-11-30,nike,pegasus,Nike,Pegasus,98,97.49,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-11-30,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2349,7 +2349,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-01,asics,gel-kayano,ASICS,GEL-Kayano,137,120,5,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-01,asics,gel-nyc,ASICS,GEL-NYC,62.99,72.5,22,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-01,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-01,converse,chuck-70,Converse,Chuck 70,43.19,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-01,converse,chuck-70,Converse,Chuck 70,42.99,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-01,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-01,new-balance,530,New Balance,530,47.96,50,15,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-01,new-balance,574,New Balance,574,38.68,59.5,13,https://sneakerpicks.nl/merken/new-balance/574
@@ -2357,7 +2357,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-01,new-balance,9060,New Balance,9060,105,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-01,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-01,nike,air-jordan-1,Nike,Air Jordan 1,94.27,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-01,nike,air-max,Nike,Air Max,79.95,79.95,21,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-01,nike,air-max,Nike,Air Max,77.99,77.95,21,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-01,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-01,nike,air-max-270,Nike,Air Max 270,74.95,74.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-01,nike,air-max-90,Nike,Air Max 90,129.5,129.5,20,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2366,7 +2366,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-01,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-01,nike,cortez,Nike,Cortez,40.19,41.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-01,nike,dunk-high,Nike,Dunk High,47.95,47.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-01,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-01,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-01,nike,p-6000,Nike,P-6000,55.99,55.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-01,nike,pegasus,Nike,Pegasus,99.95,97.49,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-01,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2390,7 +2390,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-02,asics,gel-kayano,ASICS,GEL-Kayano,137,120,5,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-02,asics,gel-nyc,ASICS,GEL-NYC,98,72.5,22,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-02,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-02,converse,chuck-70,Converse,Chuck 70,45,44.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-02,converse,chuck-70,Converse,Chuck 70,42.99,44.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-02,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-02,new-balance,530,New Balance,530,47.96,49,13,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-02,new-balance,574,New Balance,574,60.16,59.5,13,https://sneakerpicks.nl/merken/new-balance/574
@@ -2398,7 +2398,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-02,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-02,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-02,nike,air-jordan-1,Nike,Air Jordan 1,94.27,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-02,nike,air-max,Nike,Air Max,79.95,79.95,21,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-02,nike,air-max,Nike,Air Max,77.99,77.95,21,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-02,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-02,nike,air-max-270,Nike,Air Max 270,83.99,74.95,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-02,nike,air-max-90,Nike,Air Max 90,129.5,129.5,20,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2407,7 +2407,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-02,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-02,nike,cortez,Nike,Cortez,41.99,41.99,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-02,nike,dunk-high,Nike,Dunk High,49.95,47.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-02,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-02,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-02,nike,p-6000,Nike,P-6000,60,55.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-02,nike,pegasus,Nike,Pegasus,97.99,97.74,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-02,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2431,7 +2431,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-03,asics,gel-kayano,ASICS,GEL-Kayano,137,120,5,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-03,asics,gel-nyc,ASICS,GEL-NYC,98,72.5,21,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-03,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,3,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-03,converse,chuck-70,Converse,Chuck 70,45,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-03,converse,chuck-70,Converse,Chuck 70,42.99,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-03,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-03,new-balance,530,New Balance,530,47.96,47.99,15,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-03,new-balance,574,New Balance,574,50.52,59.5,13,https://sneakerpicks.nl/merken/new-balance/574
@@ -2439,7 +2439,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-03,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-03,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-03,nike,air-jordan-1,Nike,Air Jordan 1,94.27,93.79,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-03,nike,air-max,Nike,Air Max,79.95,79.95,21,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-03,nike,air-max,Nike,Air Max,77.99,77.95,21,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-03,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-03,nike,air-max-270,Nike,Air Max 270,83.99,74.95,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-03,nike,air-max-90,Nike,Air Max 90,129.5,129.5,20,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2448,7 +2448,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-03,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-03,nike,cortez,Nike,Cortez,41.99,41.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-03,nike,dunk-high,Nike,Dunk High,49.95,47.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-03,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-03,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-03,nike,p-6000,Nike,P-6000,50,55.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-03,nike,pegasus,Nike,Pegasus,97.99,97.99,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-03,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2472,7 +2472,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-04,asics,gel-kayano,ASICS,GEL-Kayano,120,120,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-04,asics,gel-nyc,ASICS,GEL-NYC,73.49,71.75,22,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-04,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-04,converse,chuck-70,Converse,Chuck 70,45,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-04,converse,chuck-70,Converse,Chuck 70,42.99,43.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-04,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-04,new-balance,530,New Balance,530,59.95,47.99,14,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-04,new-balance,574,New Balance,574,60.49,59.5,12,https://sneakerpicks.nl/merken/new-balance/574
@@ -2480,7 +2480,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-04,new-balance,9060,New Balance,9060,70,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-04,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-04,nike,air-jordan-1,Nike,Air Jordan 1,94.27,93.79,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-04,nike,air-max,Nike,Air Max,79.95,79.95,21,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-04,nike,air-max,Nike,Air Max,77.99,77.95,21,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-04,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-04,nike,air-max-270,Nike,Air Max 270,83.99,74.95,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-04,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2489,7 +2489,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-04,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-04,nike,cortez,Nike,Cortez,41.99,41.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-04,nike,dunk-high,Nike,Dunk High,49.95,47.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-04,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-04,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-04,nike,p-6000,Nike,P-6000,40,55.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-04,nike,pegasus,Nike,Pegasus,96,97.99,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-04,nike,vomero-5,Nike,Vomero 5,63.99,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2512,7 +2512,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-05,asics,gel-kayano,ASICS,GEL-Kayano,120,120,7,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-05,asics,gel-nyc,ASICS,GEL-NYC,73.49,71.75,21,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-05,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-05,converse,chuck-70,Converse,Chuck 70,45,44.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-05,converse,chuck-70,Converse,Chuck 70,42.99,42.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-05,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-05,new-balance,530,New Balance,530,43.95,47.99,15,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-05,new-balance,574,New Balance,574,59.5,59.5,12,https://sneakerpicks.nl/merken/new-balance/574
@@ -2520,7 +2520,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-05,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-05,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-05,nike,air-jordan-1,Nike,Air Jordan 1,94.27,94.03,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-05,nike,air-max,Nike,Air Max,79.95,79.95,21,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-05,nike,air-max,Nike,Air Max,77.99,77.95,21,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-05,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-05,nike,air-max-270,Nike,Air Max 270,83.99,74.95,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-05,nike,air-max-90,Nike,Air Max 90,129.5,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2529,7 +2529,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-05,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-05,nike,cortez,Nike,Cortez,41.99,41.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-05,nike,dunk-high,Nike,Dunk High,49.95,47.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-05,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-05,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-05,nike,p-6000,Nike,P-6000,40,55.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-05,nike,pegasus,Nike,Pegasus,96,97.74,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-05,nike,vomero-5,Nike,Vomero 5,63.99,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2552,7 +2552,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-06,asics,gel-kayano,ASICS,GEL-Kayano,137,120,6,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-06,asics,gel-nyc,ASICS,GEL-NYC,73.49,71.75,22,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-06,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-06,converse,chuck-70,Converse,Chuck 70,45,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-06,converse,chuck-70,Converse,Chuck 70,42.99,42.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-06,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-06,new-balance,530,New Balance,530,59.99,47.99,14,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-06,new-balance,574,New Balance,574,59.5,59.5,14,https://sneakerpicks.nl/merken/new-balance/574
@@ -2560,7 +2560,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-06,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-06,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-06,nike,air-jordan-1,Nike,Air Jordan 1,94.27,94.27,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-06,nike,air-max,Nike,Air Max,79.95,79.95,21,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-06,nike,air-max,Nike,Air Max,77.99,77.95,21,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-06,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-06,nike,air-max-270,Nike,Air Max 270,83.99,74.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-06,nike,air-max-90,Nike,Air Max 90,129.5,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2569,7 +2569,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-06,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-06,nike,cortez,Nike,Cortez,41.99,41.99,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-06,nike,dunk-high,Nike,Dunk High,49.95,47.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-06,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-06,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-06,nike,p-6000,Nike,P-6000,40,55.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-06,nike,pegasus,Nike,Pegasus,97.99,97.74,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-06,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2592,7 +2592,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-07,asics,gel-kayano,ASICS,GEL-Kayano,120,120,7,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-07,asics,gel-nyc,ASICS,GEL-NYC,73.49,71.75,20,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-07,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-07,converse,chuck-70,Converse,Chuck 70,45,44.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-07,converse,chuck-70,Converse,Chuck 70,45,42.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-07,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-07,new-balance,530,New Balance,530,59.99,47.99,15,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-07,new-balance,574,New Balance,574,59.5,59.5,14,https://sneakerpicks.nl/merken/new-balance/574
@@ -2600,7 +2600,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-07,new-balance,9060,New Balance,9060,90,90,17,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-07,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-07,nike,air-jordan-1,Nike,Air Jordan 1,94.27,94.27,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-07,nike,air-max,Nike,Air Max,79.95,79.95,21,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-07,nike,air-max,Nike,Air Max,77.99,77.95,21,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-07,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-07,nike,air-max-270,Nike,Air Max 270,83.99,74.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-07,nike,air-max-90,Nike,Air Max 90,129,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2609,7 +2609,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-07,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-07,nike,cortez,Nike,Cortez,41.99,41.99,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-07,nike,dunk-high,Nike,Dunk High,49.95,47.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-07,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-07,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-07,nike,p-6000,Nike,P-6000,40,55.99,20,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-07,nike,pegasus,Nike,Pegasus,97.99,97.74,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-07,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2632,7 +2632,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-08,asics,gel-kayano,ASICS,GEL-Kayano,120,120,7,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-08,asics,gel-nyc,ASICS,GEL-NYC,73.49,71.75,21,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-08,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-08,converse,chuck-70,Converse,Chuck 70,45,44.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-08,converse,chuck-70,Converse,Chuck 70,45,42.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-08,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-08,new-balance,530,New Balance,530,59.99,47.99,15,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-08,new-balance,574,New Balance,574,59.5,59.5,13,https://sneakerpicks.nl/merken/new-balance/574
@@ -2640,7 +2640,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-08,new-balance,9060,New Balance,9060,105,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-08,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-08,nike,air-jordan-1,Nike,Air Jordan 1,94.27,94.27,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-08,nike,air-max,Nike,Air Max,79.95,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-08,nike,air-max,Nike,Air Max,77.99,77.95,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-08,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-08,nike,air-max-270,Nike,Air Max 270,105.95,74.95,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-08,nike,air-max-90,Nike,Air Max 90,129.5,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2649,7 +2649,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-08,nike,air-max-plus,Nike,Air Max Plus,89.99,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-08,nike,cortez,Nike,Cortez,41.99,41.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-08,nike,dunk-high,Nike,Dunk High,49.95,47.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-08,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-08,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-08,nike,p-6000,Nike,P-6000,40,55.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-08,nike,pegasus,Nike,Pegasus,97.99,97.74,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-08,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2672,7 +2672,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-09,asics,gel-kayano,ASICS,GEL-Kayano,120,120,8,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-09,asics,gel-nyc,ASICS,GEL-NYC,73.49,71.75,21,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-09,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-09,converse,chuck-70,Converse,Chuck 70,45,44.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-09,converse,chuck-70,Converse,Chuck 70,45,42.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-09,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-09,new-balance,530,New Balance,530,52.16,50.08,15,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-09,new-balance,574,New Balance,574,59.5,59.5,13,https://sneakerpicks.nl/merken/new-balance/574
@@ -2680,7 +2680,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-09,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-09,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-09,nike,air-jordan-1,Nike,Air Jordan 1,94.27,94.27,9,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-09,nike,air-max,Nike,Air Max,79.95,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-09,nike,air-max,Nike,Air Max,78,77.95,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-09,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-09,nike,air-max-270,Nike,Air Max 270,105.95,74.95,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-09,nike,air-max-90,Nike,Air Max 90,129.5,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2689,7 +2689,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-09,nike,air-max-plus,Nike,Air Max Plus,89.99,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-09,nike,cortez,Nike,Cortez,41.99,41.99,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-09,nike,dunk-high,Nike,Dunk High,49.95,47.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-09,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-09,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-09,nike,p-6000,Nike,P-6000,40,55.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-09,nike,pegasus,Nike,Pegasus,97,97.49,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-09,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2712,7 +2712,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-10,asics,gel-kayano,ASICS,GEL-Kayano,120,120,7,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-10,asics,gel-nyc,ASICS,GEL-NYC,73.49,71.75,21,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-10,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-10,converse,chuck-70,Converse,Chuck 70,45,45,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-10,converse,chuck-70,Converse,Chuck 70,45,42.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-10,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-10,new-balance,530,New Balance,530,52.16,52.16,14,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-10,new-balance,574,New Balance,574,59.5,59.5,14,https://sneakerpicks.nl/merken/new-balance/574
@@ -2720,7 +2720,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-10,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-10,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-10,nike,air-jordan-1,Nike,Air Jordan 1,94.27,94.27,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-10,nike,air-max,Nike,Air Max,79.95,79.95,19,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-10,nike,air-max,Nike,Air Max,77.99,77.95,19,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-10,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-10,nike,air-max-270,Nike,Air Max 270,105.95,74.95,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-10,nike,air-max-90,Nike,Air Max 90,129.5,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2729,7 +2729,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-10,nike,air-max-plus,Nike,Air Max Plus,89.99,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-10,nike,cortez,Nike,Cortez,41.99,41.99,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-10,nike,dunk-high,Nike,Dunk High,49.95,47.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-10,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-10,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-10,nike,p-6000,Nike,P-6000,40,55.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-10,nike,pegasus,Nike,Pegasus,97,97.49,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-10,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2752,7 +2752,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-11,asics,gel-kayano,ASICS,GEL-Kayano,120,120,8,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-11,asics,gel-nyc,ASICS,GEL-NYC,73.49,71.75,20,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-11,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-11,converse,chuck-70,Converse,Chuck 70,45,45,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-11,converse,chuck-70,Converse,Chuck 70,45,42.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-11,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-11,new-balance,530,New Balance,530,52.16,52.16,16,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-11,new-balance,574,New Balance,574,59.5,59.5,13,https://sneakerpicks.nl/merken/new-balance/574
@@ -2760,7 +2760,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-11,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-11,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-11,nike,air-jordan-1,Nike,Air Jordan 1,94.27,94.27,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-11,nike,air-max,Nike,Air Max,79.95,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-11,nike,air-max,Nike,Air Max,77.99,77.95,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-11,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-11,nike,air-max-270,Nike,Air Max 270,105.95,74.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-11,nike,air-max-90,Nike,Air Max 90,129.5,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2769,7 +2769,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-11,nike,air-max-plus,Nike,Air Max Plus,75,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-11,nike,cortez,Nike,Cortez,41.99,41.99,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-11,nike,dunk-high,Nike,Dunk High,49.95,47.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-11,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-11,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-11,nike,p-6000,Nike,P-6000,40,55.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-11,nike,pegasus,Nike,Pegasus,96,97.49,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-11,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2792,7 +2792,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-12,asics,gel-kayano,ASICS,GEL-Kayano,105,120,8,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-12,asics,gel-nyc,ASICS,GEL-NYC,73.49,71.75,22,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-12,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-12,converse,chuck-70,Converse,Chuck 70,45,45,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-12,converse,chuck-70,Converse,Chuck 70,45,42.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-12,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-12,new-balance,530,New Balance,530,47.99,52.16,16,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-12,new-balance,574,New Balance,574,54.99,59.5,14,https://sneakerpicks.nl/merken/new-balance/574
@@ -2800,7 +2800,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-12,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-12,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-12,nike,air-jordan-1,Nike,Air Jordan 1,94.27,94.27,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-12,nike,air-max,Nike,Air Max,79.95,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-12,nike,air-max,Nike,Air Max,77.99,77.95,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-12,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-12,nike,air-max-270,Nike,Air Max 270,105.95,74.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-12,nike,air-max-90,Nike,Air Max 90,129.5,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2809,7 +2809,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-12,nike,air-max-plus,Nike,Air Max Plus,75,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-12,nike,cortez,Nike,Cortez,41.99,41.99,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-12,nike,dunk-high,Nike,Dunk High,49.95,47.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-12,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-12,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-12,nike,p-6000,Nike,P-6000,40,55.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-12,nike,pegasus,Nike,Pegasus,96,97.49,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-12,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2832,7 +2832,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-13,asics,gel-kayano,ASICS,GEL-Kayano,105,120,8,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-13,asics,gel-nyc,ASICS,GEL-NYC,73.49,71.75,22,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-13,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-13,converse,chuck-70,Converse,Chuck 70,45,45,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-13,converse,chuck-70,Converse,Chuck 70,45,42.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-13,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-13,new-balance,530,New Balance,530,44.12,50.08,16,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-13,new-balance,574,New Balance,574,47.99,59.5,14,https://sneakerpicks.nl/merken/new-balance/574
@@ -2840,7 +2840,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-13,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-13,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-13,nike,air-jordan-1,Nike,Air Jordan 1,94.27,94.27,11,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-13,nike,air-max,Nike,Air Max,79.95,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-13,nike,air-max,Nike,Air Max,78,77.97,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-13,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-13,nike,air-max-270,Nike,Air Max 270,105.95,74.95,9,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-13,nike,air-max-90,Nike,Air Max 90,129.5,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2849,7 +2849,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-13,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-13,nike,cortez,Nike,Cortez,41.99,41.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-13,nike,dunk-high,Nike,Dunk High,49.95,47.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-13,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-13,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-13,nike,p-6000,Nike,P-6000,40,55.99,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-13,nike,pegasus,Nike,Pegasus,97.95,97.49,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-13,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2872,7 +2872,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-14,asics,gel-kayano,ASICS,GEL-Kayano,105,120,8,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-14,asics,gel-nyc,ASICS,GEL-NYC,73.49,71.75,21,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-14,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-14,converse,chuck-70,Converse,Chuck 70,45,45,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-14,converse,chuck-70,Converse,Chuck 70,45,42.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-14,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-14,new-balance,530,New Balance,530,47.99,47.99,14,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-14,new-balance,574,New Balance,574,54.99,59.5,13,https://sneakerpicks.nl/merken/new-balance/574
@@ -2880,7 +2880,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-14,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-14,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-14,nike,air-jordan-1,Nike,Air Jordan 1,94.27,94.27,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-14,nike,air-max,Nike,Air Max,79.95,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-14,nike,air-max,Nike,Air Max,78,77.99,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-14,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-14,nike,air-max-270,Nike,Air Max 270,100,74.95,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-14,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2889,7 +2889,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-14,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-14,nike,cortez,Nike,Cortez,41.99,41.99,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-14,nike,dunk-high,Nike,Dunk High,49.95,47.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-14,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-14,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-14,nike,p-6000,Nike,P-6000,40,54.97,18,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-14,nike,pegasus,Nike,Pegasus,97.95,97.49,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-14,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2912,7 +2912,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-15,asics,gel-kayano,ASICS,GEL-Kayano,105,120,7,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-15,asics,gel-nyc,ASICS,GEL-NYC,73.49,71.75,22,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-15,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-15,converse,chuck-70,Converse,Chuck 70,45,45,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-15,converse,chuck-70,Converse,Chuck 70,45,42.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-15,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-15,new-balance,530,New Balance,530,59.95,47.99,16,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-15,new-balance,574,New Balance,574,54.99,59.5,13,https://sneakerpicks.nl/merken/new-balance/574
@@ -2920,7 +2920,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-15,new-balance,9060,New Balance,9060,90,90,17,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-15,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-15,nike,air-jordan-1,Nike,Air Jordan 1,94.27,94.27,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-15,nike,air-max,Nike,Air Max,79.95,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-15,nike,air-max,Nike,Air Max,78,77.99,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-15,nike,air-max-1,Nike,Air Max 1,79.95,79.95,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-15,nike,air-max-270,Nike,Air Max 270,100,74.95,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-15,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2929,7 +2929,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-15,nike,air-max-plus,Nike,Air Max Plus,90,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-15,nike,cortez,Nike,Cortez,41.99,41.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-15,nike,dunk-high,Nike,Dunk High,49.95,47.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-15,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-15,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-15,nike,p-6000,Nike,P-6000,40,51.98,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-15,nike,pegasus,Nike,Pegasus,97.95,97.49,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-15,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2952,7 +2952,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-16,asics,gel-kayano,ASICS,GEL-Kayano,105,120,8,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-16,asics,gel-nyc,ASICS,GEL-NYC,70,70,22,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-16,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-16,converse,chuck-70,Converse,Chuck 70,45,45,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-16,converse,chuck-70,Converse,Chuck 70,45,42.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-16,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-16,new-balance,530,New Balance,530,44.12,47.98,16,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-16,new-balance,574,New Balance,574,54.99,59.5,13,https://sneakerpicks.nl/merken/new-balance/574
@@ -2960,7 +2960,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-16,new-balance,9060,New Balance,9060,90,90,16,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-16,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-16,nike,air-jordan-1,Nike,Air Jordan 1,94.27,94.27,11,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-16,nike,air-max,Nike,Air Max,79.95,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-16,nike,air-max,Nike,Air Max,78,77.99,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-16,nike,air-max-1,Nike,Air Max 1,99.99,86.73,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-16,nike,air-max-270,Nike,Air Max 270,100,79.47,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-16,nike,air-max-90,Nike,Air Max 90,129.5,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -2969,7 +2969,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-16,nike,air-max-plus,Nike,Air Max Plus,89.99,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-16,nike,cortez,Nike,Cortez,41.99,41.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-16,nike,dunk-high,Nike,Dunk High,49.95,48.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-16,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-16,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-16,nike,p-6000,Nike,P-6000,30,50,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-16,nike,pegasus,Nike,Pegasus,97.95,97.49,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-16,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -2992,7 +2992,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-17,asics,gel-kayano,ASICS,GEL-Kayano,105,120,8,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-17,asics,gel-nyc,ASICS,GEL-NYC,70,70,22,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-17,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-17,converse,chuck-70,Converse,Chuck 70,45,45,9,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-17,converse,chuck-70,Converse,Chuck 70,45,42.99,9,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-17,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-17,new-balance,530,New Balance,530,52.16,47.99,16,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-17,new-balance,574,New Balance,574,54.99,59.5,13,https://sneakerpicks.nl/merken/new-balance/574
@@ -3000,7 +3000,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-17,new-balance,9060,New Balance,9060,90,90,17,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-17,nike,air-force-1,Nike,Air Force 1,77.99,77.99,18,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-17,nike,air-jordan-1,Nike,Air Jordan 1,94.27,94.27,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-17,nike,air-max,Nike,Air Max,79.95,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-17,nike,air-max,Nike,Air Max,78,77.99,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-17,nike,air-max-1,Nike,Air Max 1,109.95,86.73,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-17,nike,air-max-270,Nike,Air Max 270,100,83.99,8,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-17,nike,air-max-90,Nike,Air Max 90,129.7,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -3009,7 +3009,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-17,nike,air-max-plus,Nike,Air Max Plus,60,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-17,nike,cortez,Nike,Cortez,41.99,41.99,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-17,nike,dunk-high,Nike,Dunk High,49.95,49.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-17,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-17,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-17,nike,p-6000,Nike,P-6000,30,50,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-17,nike,pegasus,Nike,Pegasus,97.95,97.49,13,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-17,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -3032,7 +3032,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-18,asics,gel-kayano,ASICS,GEL-Kayano,95,120,8,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-18,asics,gel-nyc,ASICS,GEL-NYC,70,70,22,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-18,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-18,converse,chuck-70,Converse,Chuck 70,45,45,10,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-18,converse,chuck-70,Converse,Chuck 70,45,42.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-18,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-18,new-balance,530,New Balance,530,52.16,47.99,17,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-18,new-balance,574,New Balance,574,54.99,59.5,14,https://sneakerpicks.nl/merken/new-balance/574
@@ -3040,7 +3040,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-18,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-18,nike,air-force-1,Nike,Air Force 1,77.99,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-18,nike,air-jordan-1,Nike,Air Jordan 1,94.27,94.27,11,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-18,nike,air-max,Nike,Air Max,79.95,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-18,nike,air-max,Nike,Air Max,78,77.99,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-18,nike,air-max-1,Nike,Air Max 1,109.95,86.73,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-18,nike,air-max-270,Nike,Air Max 270,99.99,83.99,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-18,nike,air-max-90,Nike,Air Max 90,129.7,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -3049,7 +3049,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-18,nike,air-max-plus,Nike,Air Max Plus,60,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-18,nike,cortez,Nike,Cortez,41.99,41.99,13,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-18,nike,dunk-high,Nike,Dunk High,49.95,49.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-18,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-18,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-18,nike,p-6000,Nike,P-6000,30,45,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-18,nike,pegasus,Nike,Pegasus,97.95,97.72,14,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-18,nike,vomero-5,Nike,Vomero 5,63.99,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -3072,7 +3072,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-19,asics,gel-kayano,ASICS,GEL-Kayano,110,120,8,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-19,asics,gel-nyc,ASICS,GEL-NYC,73.49,71.75,22,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-19,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-19,converse,chuck-70,Converse,Chuck 70,45,45,10,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-19,converse,chuck-70,Converse,Chuck 70,45,42.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-19,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-19,new-balance,530,New Balance,530,52.16,47.99,17,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-19,new-balance,574,New Balance,574,54.99,59.5,14,https://sneakerpicks.nl/merken/new-balance/574
@@ -3080,7 +3080,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-19,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-19,nike,air-force-1,Nike,Air Force 1,77.99,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-19,nike,air-jordan-1,Nike,Air Jordan 1,94.58,94.27,12,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-19,nike,air-max,Nike,Air Max,79.95,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-19,nike,air-max,Nike,Air Max,78,77.99,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-19,nike,air-max-1,Nike,Air Max 1,109.95,86.73,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-19,nike,air-max-270,Nike,Air Max 270,100,83.99,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-19,nike,air-max-90,Nike,Air Max 90,129.7,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -3089,7 +3089,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-19,nike,air-max-plus,Nike,Air Max Plus,60,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-19,nike,cortez,Nike,Cortez,41.99,41.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-19,nike,dunk-high,Nike,Dunk High,49.95,49.95,11,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-19,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-19,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-19,nike,p-6000,Nike,P-6000,30,40,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-19,nike,pegasus,Nike,Pegasus,97.95,97.72,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-19,nike,vomero-5,Nike,Vomero 5,63.99,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -3112,7 +3112,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-20,asics,gel-kayano,ASICS,GEL-Kayano,110,120,8,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-20,asics,gel-nyc,ASICS,GEL-NYC,73.49,73.49,23,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-20,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-20,converse,chuck-70,Converse,Chuck 70,45,45,10,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-20,converse,chuck-70,Converse,Chuck 70,45,42.99,10,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-20,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-20,new-balance,530,New Balance,530,59.95,47.99,17,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-20,new-balance,574,New Balance,574,54.99,59.5,14,https://sneakerpicks.nl/merken/new-balance/574
@@ -3120,7 +3120,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-20,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-20,nike,air-force-1,Nike,Air Force 1,77.99,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-20,nike,air-jordan-1,Nike,Air Jordan 1,94.58,94.27,12,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-20,nike,air-max,Nike,Air Max,79.95,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-20,nike,air-max,Nike,Air Max,78,77.99,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-20,nike,air-max-1,Nike,Air Max 1,109.95,86.73,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-20,nike,air-max-270,Nike,Air Max 270,100,83.99,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-20,nike,air-max-90,Nike,Air Max 90,129.7,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -3129,7 +3129,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-20,nike,air-max-plus,Nike,Air Max Plus,89.95,90,15,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-20,nike,cortez,Nike,Cortez,41.99,41.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-20,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-20,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-20,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-20,nike,p-6000,Nike,P-6000,30,40,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-20,nike,pegasus,Nike,Pegasus,97.95,97.95,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-20,nike,vomero-5,Nike,Vomero 5,63.99,63.99,12,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -3152,7 +3152,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-21,asics,gel-kayano,ASICS,GEL-Kayano,110,120,8,https://sneakerpicks.nl/merken/asics/gel-kayano
 2026-12-21,asics,gel-nyc,ASICS,GEL-NYC,73.49,73.49,23,https://sneakerpicks.nl/merken/asics/gel-nyc
 2026-12-21,asics,gel-quantum,ASICS,GEL-Quantum,152.99,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
-2026-12-21,converse,chuck-70,Converse,Chuck 70,45,45,10,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-21,converse,chuck-70,Converse,Chuck 70,45,44,10,https://sneakerpicks.nl/merken/converse/chuck-70
 2026-12-21,la-conte-paris,ge-sneakers,La Conte Paris,ge Sneakers,72.93,72.93,1,https://sneakerpicks.nl/merken/la-conte-paris/ge-sneakers
 2026-12-21,new-balance,530,New Balance,530,59.95,47.99,16,https://sneakerpicks.nl/merken/new-balance/530
 2026-12-21,new-balance,574,New Balance,574,54.99,59.5,15,https://sneakerpicks.nl/merken/new-balance/574
@@ -3160,7 +3160,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-21,new-balance,9060,New Balance,9060,90,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-21,nike,air-force-1,Nike,Air Force 1,77.99,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-21,nike,air-jordan-1,Nike,Air Jordan 1,94.58,94.27,12,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-21,nike,air-max,Nike,Air Max,79.95,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-21,nike,air-max,Nike,Air Max,78,77.99,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-21,nike,air-max-1,Nike,Air Max 1,106.5,86.73,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-21,nike,air-max-270,Nike,Air Max 270,100,83.99,6,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-21,nike,air-max-90,Nike,Air Max 90,129.7,129.5,19,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -3169,7 +3169,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-21,nike,air-max-plus,Nike,Air Max Plus,89.95,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-21,nike,cortez,Nike,Cortez,31.49,41.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-21,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-21,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-21,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-21,nike,p-6000,Nike,P-6000,54.99,40,19,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-21,nike,pegasus,Nike,Pegasus,97.95,97.95,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-21,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -3200,7 +3200,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-22,new-balance,9060,New Balance,9060,99.99,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-22,nike,air-force-1,Nike,Air Force 1,77.99,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-22,nike,air-jordan-1,Nike,Air Jordan 1,94.58,94.27,11,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-22,nike,air-max,Nike,Air Max,79.95,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-22,nike,air-max,Nike,Air Max,78,77.99,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-22,nike,air-max-1,Nike,Air Max 1,106.5,86.73,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-22,nike,air-max-270,Nike,Air Max 270,100,91.99,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-22,nike,air-max-90,Nike,Air Max 90,129.7,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -3209,7 +3209,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-22,nike,air-max-plus,Nike,Air Max Plus,89.95,90,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-22,nike,cortez,Nike,Cortez,41.99,41.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-22,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-22,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-22,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-22,nike,p-6000,Nike,P-6000,54.99,40,18,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-22,nike,pegasus,Nike,Pegasus,97.95,97.95,15,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-22,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -3240,7 +3240,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-23,new-balance,9060,New Balance,9060,99.99,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-23,nike,air-force-1,Nike,Air Force 1,77.99,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-23,nike,air-jordan-1,Nike,Air Jordan 1,94.58,94.27,11,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-23,nike,air-max,Nike,Air Max,79.75,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-23,nike,air-max,Nike,Air Max,78,77.99,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-23,nike,air-max-1,Nike,Air Max 1,106.5,86.73,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-23,nike,air-max-270,Nike,Air Max 270,100,100,6,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-23,nike,air-max-90,Nike,Air Max 90,129.7,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -3249,7 +3249,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-23,nike,air-max-plus,Nike,Air Max Plus,89.95,90,13,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-23,nike,cortez,Nike,Cortez,41.99,41.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-23,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-23,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-23,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-23,nike,p-6000,Nike,P-6000,54.99,40,18,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-23,nike,pegasus,Nike,Pegasus,97.95,97.95,17,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-23,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -3279,7 +3279,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-24,new-balance,9060,New Balance,9060,90,90,17,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-24,nike,air-force-1,Nike,Air Force 1,77.99,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-24,nike,air-jordan-1,Nike,Air Jordan 1,94.58,94.27,10,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-24,nike,air-max,Nike,Air Max,79.95,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-24,nike,air-max,Nike,Air Max,78,77.99,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-24,nike,air-max-1,Nike,Air Max 1,106.5,86.73,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-24,nike,air-max-270,Nike,Air Max 270,100,100,6,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-24,nike,air-max-90,Nike,Air Max 90,129.7,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -3288,7 +3288,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-24,nike,air-max-plus,Nike,Air Max Plus,89.95,89.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-24,nike,cortez,Nike,Cortez,41.99,41.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-24,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-24,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-24,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-24,nike,p-6000,Nike,P-6000,54.99,40,18,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-24,nike,pegasus,Nike,Pegasus,97.95,97.95,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-24,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -3318,7 +3318,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-25,new-balance,9060,New Balance,9060,90,90,19,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-25,nike,air-force-1,Nike,Air Force 1,77.99,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-25,nike,air-jordan-1,Nike,Air Jordan 1,94.58,94.27,11,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-25,nike,air-max,Nike,Air Max,79.95,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-25,nike,air-max,Nike,Air Max,78,77.99,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-25,nike,air-max-1,Nike,Air Max 1,106.5,86.73,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-25,nike,air-max-270,Nike,Air Max 270,77,100,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-25,nike,air-max-90,Nike,Air Max 90,129.7,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -3327,7 +3327,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-25,nike,air-max-plus,Nike,Air Max Plus,89.95,89.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-25,nike,cortez,Nike,Cortez,41.99,41.99,11,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-25,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-25,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-25,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-25,nike,p-6000,Nike,P-6000,54.99,40,18,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-25,nike,pegasus,Nike,Pegasus,97.95,97.95,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-25,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -3357,7 +3357,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-26,new-balance,9060,New Balance,9060,100,90,18,https://sneakerpicks.nl/merken/new-balance/9060
 2026-12-26,nike,air-force-1,Nike,Air Force 1,77.99,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
 2026-12-26,nike,air-jordan-1,Nike,Air Jordan 1,94.58,94.27,11,https://sneakerpicks.nl/merken/nike/air-jordan-1
-2026-12-26,nike,air-max,Nike,Air Max,79.95,79.95,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-26,nike,air-max,Nike,Air Max,78,78,20,https://sneakerpicks.nl/merken/nike/air-max
 2026-12-26,nike,air-max-1,Nike,Air Max 1,106.5,86.73,12,https://sneakerpicks.nl/merken/nike/air-max-1
 2026-12-26,nike,air-max-270,Nike,Air Max 270,92.74,100,7,https://sneakerpicks.nl/merken/nike/air-max-270
 2026-12-26,nike,air-max-90,Nike,Air Max 90,129.7,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
@@ -3366,7 +3366,7 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-26,nike,air-max-plus,Nike,Air Max Plus,89.95,89.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
 2026-12-26,nike,cortez,Nike,Cortez,41.99,41.99,12,https://sneakerpicks.nl/merken/nike/cortez
 2026-12-26,nike,dunk-high,Nike,Dunk High,49.95,49.95,10,https://sneakerpicks.nl/merken/nike/dunk-high
-2026-12-26,nike,dunk-low,Nike,Dunk Low,79.99,79.99,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-26,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
 2026-12-26,nike,p-6000,Nike,P-6000,54.99,40,18,https://sneakerpicks.nl/merken/nike/p-6000
 2026-12-26,nike,pegasus,Nike,Pegasus,97.95,97.95,16,https://sneakerpicks.nl/merken/nike/pegasus
 2026-12-26,nike,vomero-5,Nike,Vomero 5,63.99,63.99,10,https://sneakerpicks.nl/merken/nike/vomero-5
@@ -3376,3 +3376,42 @@ date,brand_slug,model_slug,brand,model,lowest_price_eur,normal_price_30d_eur,sho
 2026-12-26,vans,knu-skool,Vans,Knu Skool,45.5,45,13,https://sneakerpicks.nl/merken/vans/knu-skool
 2026-12-26,vans,old-skool,Vans,Old Skool,40,40,23,https://sneakerpicks.nl/merken/vans/old-skool
 2026-12-26,vans,sk8-hi,Vans,Sk8-Hi,39.99,41.49,9,https://sneakerpicks.nl/merken/vans/sk8-hi
+2026-12-27,adidas,campus-00s,adidas,Campus 00s,36,36,17,https://sneakerpicks.nl/merken/adidas/campus-00s
+2026-12-27,adidas,gazelle,adidas,Gazelle,47,48,20,https://sneakerpicks.nl/merken/adidas/gazelle
+2026-12-27,adidas,handball-spezial,adidas,Handball Spezial,45.5,41,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
+2026-12-27,adidas,samba,adidas,Samba,40,40,21,https://sneakerpicks.nl/merken/adidas/samba
+2026-12-27,adidas,samba-og,adidas,Samba OG,65.99,65.99,21,https://sneakerpicks.nl/merken/adidas/samba-og
+2026-12-27,adidas,sl-72,adidas,SL 72,55,49.99,13,https://sneakerpicks.nl/merken/adidas/sl-72
+2026-12-27,adidas,superstar,adidas,Superstar,55,53.89,16,https://sneakerpicks.nl/merken/adidas/superstar
+2026-12-27,adidas,ultraboost,adidas,Ultraboost,51.99,51.99,10,https://sneakerpicks.nl/merken/adidas/ultraboost
+2026-12-27,adidas-originals,handball-spezial,adidas,Handball Spezial,45.5,41,22,https://sneakerpicks.nl/merken/adidas/handball-spezial
+2026-12-27,asics,gel-1130,ASICS,GEL-1130,99,98.92,15,https://sneakerpicks.nl/merken/asics/gel-1130
+2026-12-27,asics,gel-kayano,ASICS,GEL-Kayano,110,110,8,https://sneakerpicks.nl/merken/asics/gel-kayano
+2026-12-27,asics,gel-nyc,ASICS,GEL-NYC,75,73.49,23,https://sneakerpicks.nl/merken/asics/gel-nyc
+2026-12-27,asics,gel-quantum,ASICS,GEL-Quantum,141,152.99,4,https://sneakerpicks.nl/merken/asics/gel-quantum
+2026-12-27,converse,chuck-70,Converse,Chuck 70,45,45,11,https://sneakerpicks.nl/merken/converse/chuck-70
+2026-12-27,new-balance,530,New Balance,530,59.99,52.16,15,https://sneakerpicks.nl/merken/new-balance/530
+2026-12-27,new-balance,574,New Balance,574,54.99,54.99,14,https://sneakerpicks.nl/merken/new-balance/574
+2026-12-27,new-balance,740,New Balance,740,50,50,15,https://sneakerpicks.nl/merken/new-balance/740
+2026-12-27,new-balance,9060,New Balance,9060,100,90,18,https://sneakerpicks.nl/merken/new-balance/9060
+2026-12-27,nike,air-force-1,Nike,Air Force 1,77.99,77.99,19,https://sneakerpicks.nl/merken/nike/air-force-1
+2026-12-27,nike,air-jordan-1,Nike,Air Jordan 1,94.58,94.27,12,https://sneakerpicks.nl/merken/nike/air-jordan-1
+2026-12-27,nike,air-max,Nike,Air Max,78,78,20,https://sneakerpicks.nl/merken/nike/air-max
+2026-12-27,nike,air-max-1,Nike,Air Max 1,106.5,86.73,12,https://sneakerpicks.nl/merken/nike/air-max-1
+2026-12-27,nike,air-max-270,Nike,Air Max 270,100,100,7,https://sneakerpicks.nl/merken/nike/air-max-270
+2026-12-27,nike,air-max-90,Nike,Air Max 90,129.7,129.5,18,https://sneakerpicks.nl/merken/nike/air-max-90
+2026-12-27,nike,air-max-95,Nike,Air Max 95,84,88.19,13,https://sneakerpicks.nl/merken/nike/air-max-95
+2026-12-27,nike,air-max-97,Nike,Air Max 97,378.45,377.2,1,https://sneakerpicks.nl/merken/nike/air-max-97
+2026-12-27,nike,air-max-plus,Nike,Air Max Plus,88,89.99,14,https://sneakerpicks.nl/merken/nike/air-max-plus
+2026-12-27,nike,cortez,Nike,Cortez,41.99,41.99,12,https://sneakerpicks.nl/merken/nike/cortez
+2026-12-27,nike,dunk-high,Nike,Dunk High,49.95,49.95,9,https://sneakerpicks.nl/merken/nike/dunk-high
+2026-12-27,nike,dunk-low,Nike,Dunk Low,49.95,49.95,17,https://sneakerpicks.nl/merken/nike/dunk-low
+2026-12-27,nike,p-6000,Nike,P-6000,54.99,40,18,https://sneakerpicks.nl/merken/nike/p-6000
+2026-12-27,nike,pegasus,Nike,Pegasus,97.95,97.95,16,https://sneakerpicks.nl/merken/nike/pegasus
+2026-12-27,nike,vomero-5,Nike,Vomero 5,63.99,63.99,11,https://sneakerpicks.nl/merken/nike/vomero-5
+2026-12-27,puma,palermo,PUMA,Palermo,30.95,30.95,14,https://sneakerpicks.nl/merken/puma/palermo
+2026-12-27,puma,speedcat,PUMA,Speedcat,34.95,34.95,16,https://sneakerpicks.nl/merken/puma/speedcat
+2026-12-27,puma,suede,PUMA,Suede,38.45,38.45,16,https://sneakerpicks.nl/merken/puma/suede
+2026-12-27,vans,knu-skool,Vans,Knu Skool,45.5,45,13,https://sneakerpicks.nl/merken/vans/knu-skool
+2026-12-27,vans,old-skool,Vans,Old Skool,40,40,23,https://sneakerpicks.nl/merken/vans/old-skool
+2026-12-27,vans,sk8-hi,Vans,Sk8-Hi,39.99,39.99,8,https://sneakerpicks.nl/merken/vans/sk8-hi
